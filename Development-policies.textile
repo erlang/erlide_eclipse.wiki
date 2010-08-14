@@ -18,20 +18,26 @@ The rules are not set in stone (yet :-)), we'll change them as we gather more ex
 
 ??Incomplete??
 
-h3. The official repository 
+h2. The official repository 
 
-* The official repository is "erlide/erlide":http://github.com/erlide/erlide
-* The master branch is the bleeding edge, contains the latest and greatest code. 
+h3. The official repository is "erlide/erlide":http://github.com/erlide/erlide
+
+h3.  The master branch is the bleeding edge, contains the latest and greatest code. 
+
 Until we have in place comprehensive automatic tests, it may be unstable for short periods.
-* Release branches are named @rel_x_y@, with x and y being the major and minor version numbers
+
+h3.  Release branches are named @rel_x_y@, with x and y being the major and minor version numbers
+
 They contain stable codebases.
 
-h3. Your fork (recommendations)
+h2. Your fork (recommendations)
 
-* *Use different branches for different fixes/features*
+h3. Use different branches for different fixes/features
+
 If you keep different (independent) fixes separate it is much easier to get just one of them into a release. 
 
 h1. Versioning
 
 As from version 0.7 we use the following version number system:
+
 bq. Minor version numbers are even for stable releases and odd for development releases.
