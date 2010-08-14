@@ -4,7 +4,7 @@ Proper handling of line endings is very important! We don't want to get diffs on
 
 *Any submitted patch that has line endings problems will be rejected automatically!*
 
-Please make sure that you set your core.autocrlf setting properly: <pre>input</pre> on Linux/OSX, <pre>true</pre> on Windows.
+Please make sure that you set your core.autocrlf setting properly: <pre>git config --add core.autocrlf input</pre> on Linux/OSX, <pre>git config --add core.autocrlf true</pre> on Windows.
 
 
 h2. Branching
