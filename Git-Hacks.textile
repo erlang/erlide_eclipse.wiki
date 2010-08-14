@@ -1,5 +1,3 @@
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
-
 h3.  Shell Prompt
 
 See this "guide":http://github.com/guides/put-your-git-branch-name-in-your-shell-prompt to make git repo information show in your shell prompt.
