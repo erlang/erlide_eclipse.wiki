@@ -1,5 +1,3 @@
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
-
 If for some reason you're not keen on "getting a GitHub account":signup and "forking Bricolage":forking in order to contribute, you can still contribute to erlide the old-fashioned way. Here's what to do:
 
 [signup]https://github.com/signup/
