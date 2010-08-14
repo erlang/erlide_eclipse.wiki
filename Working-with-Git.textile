@@ -29,11 +29,13 @@ git config --global user.email you@yourdomain.example.com
 </pre>
 
 Set also the handling of line endings, because some of us are working on Windows and mixing line endings will create a mess:
-<pre>
 On Linux/OSX:
-  git config --global core.autocrlf input
+<pre>
+git config --global core.autocrlf input
+</pre>
 On Windows:
-  git config --global core.autocrlf true
+<pre>
+git config --global core.autocrlf true
 </pre>
 
 Just for the hell of it, you might want to turn on pretty colors, too, so that diffs, statuses, and branches are colored in your terminal:
