@@ -5,7 +5,7 @@ So you've been "hacking on erlide":start for a while, "fixed a few bugs":bugs in
 [branch]working-with-branches
 [GSoC]http://code.google.com/soc/
 
-Erlide development branches always start with the string "dev_". So if you were going to implement "yaws":yaws support, you might want to create a branch called "dev_yaws", like so:
+If you were going to implement "yaws":yaws support, you might want to create a branch called "dev_yaws", like so:
 
 [yaws]http://github.com/klacke/yaws/
 
@@ -14,11 +14,11 @@ git checkout -b dev_yaws master
 git push origin dev_yaws
 </pre>
 
-The call to `git checkout -b` creates the new branch from the "master" branch. The call to `git push`, meanwhile, pushes the new branch to your forked copy of the erlide repository on GitHub. Now you're set to work on your new branch like you would any other branch. You can do whatever you like in this branch, though we do recommend that you commit early and often and use the "Git-standard message format":message. Push to your fork regularly, too.
+The call to @git checkout -b@ creates the new branch from the @master@ branch. The call to @git push@, meanwhile, pushes the new branch to your forked copy of the erlide repository on GitHub. Now you're set to work on your new branch like you would any other branch. You can do whatever you like in this branch, though we do recommend that you commit early and often and use the "Git-standard message format":message. Push to your fork regularly, too.
 
 [messages]http://www.tpope.net/node/106
 
-Periodically, you'll want to pull changes down from the project repository upstream and merge them into your branch. Doing so is a cinch with Git. First, make sure that your "master" branch is up-to-date:
+Periodically, you'll want to pull changes down from the project repository upstream and merge them into your branch. Doing so is a cinch with Git. First, make sure that your @master@ branch is up-to-date:
 
 <pre>
 git checkout master
