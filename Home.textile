@@ -23,6 +23,6 @@ If you're new with Git, please read:
 For everybody:
 * [[Git Tools and Hacks]]
 * [[Development policies]]
-* [[Building erlide]]
+* [[Building and distributing]]
 * [[Testing erlide]]
 * [[Creating a release]]
