@@ -6,6 +6,10 @@ Proper handling of line endings is very important! We don't want to get diffs on
 
 Please make sure that you set your core.autocrlf setting properly: @git config --add core.autocrlf input@ on Linux/OSX, @git config --add core.autocrlf true@ on Windows.
 
+h1. Commit policies
+
+I think "this article":http://osteele.com/archives/2008/05/commit-policies makes good suggestions.
+
 h1. Branching
 
 Earlier we used a simple development policy: use the svn trunk as the main (and basically only) branch of development. This has worked fine as long as we could afford to always only have a single branch of development. Now we have a lot more users and we have to ensure that there is a stable release where we can also pick urgent/important fixes. So we have to switch policy.
