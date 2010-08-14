@@ -12,8 +12,8 @@ h3. Example Merge
 
 Let's say that there have been a bunch of bug fixes in the "rev_1_10":rev_1_10 maintenance branch, and you want to merge them into "master":master so that the next major release will have the same fixes. (This will be a common task for erlide core developers to keep things up-to-date in the "core repository":master.) Here's what you do:
 
-[rev_1_10]http://github.com/erliders/erlide/tree/rev_1_10
-[master]http://github.com/erliders/erlide/tree/master
+[rev_1_10]http://github.com/erlide/erlide/tree/rev_1_10
+[master]http://github.com/erlide/erlide/tree/master
 
 First, make sure that both branches are up-to-date:
 
@@ -94,7 +94,7 @@ As of this writing, the GitHub fork queue "does not support merges":queue. Until
 
 [queue]http://support.github.com/discussions/repos/692-merge-does-not-appear-in-fork-queue
 
-# If you have commit access to the "canonical repository":master, you can clone it directly, do the merge, and then push it back up to the "erliders" account.
+# If you have commit access to the "canonical repository":master, you can clone it directly, do the merge, and then push it back up to the "erlide" account.
 # If you don't have commit access to the "canonical repository":master, you'll need to do the merge in a fork, push it up to GitHub, and then submit a "pull request":pullreq, as usual. It will then be up to a core developer to pull in the merge from your fork.
 
 [pullreq]http://github.com/guides/pull-requests
@@ -103,7 +103,7 @@ If you are an erlide core developer, and you or someone else has performed  merg
 replacing Git URL on the @git add remote@ line with the name of the forked repository with the merge to be pulled in:
 
 <pre>
-git clone git@github.com:erliders/erlide.git
+git clone git@github.com:erlide/erlide.git
 cd erlide
 git remote add merger git://github.com/username/erlide.git
 git pull merger master
