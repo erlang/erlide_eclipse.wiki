@@ -1,0 +1,7 @@
+We have very little automated tests yet, so testing is mostly a manual thing.
+
+When submitting a patch, if you can't provide a basic test, please describe in detail how to test it.
+
+h2. Test projects
+
+There are a number of plugin fragment projects (one for each plugin) that should contain testing code for the respective plugin.
