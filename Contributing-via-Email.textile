@@ -1,4 +1,4 @@
-If for some reason you're not keen on "getting a GitHub account":signup and "forking Bricolage":forking in order to contribute, you can still contribute to erlide the old-fashioned way. Here's what to do:
+If for some reason you're not keen on "getting a GitHub account":signup and "forking Erlide":forking in order to contribute, you can still contribute to erlide the old-fashioned way. Here's what to do:
 
 [signup]https://github.com/signup/
 [forking]contributing-a-bug-fix
