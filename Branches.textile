@@ -13,3 +13,7 @@ This is the current development branch. It includes all fixes and new features t
 h2. pu (proposed updates)
 
 Here we gather all the proposed updates, so that they can be tested and evaluated before they are include in @next@. It will be rebased frequently.
+
+h2. local bugfix branches
+
+Branches that fix a bug that has an issue on the ticket tracker should have a name that starts with that bug's id and an underscore. We would like that the rest of the name describes the issue. This helps a lot with having updated changelogs.
