@@ -8,31 +8,17 @@ Please make sure that you set your core.autocrlf setting properly: @git config -
 
 h1. Commit policies
 
-Earlier we used a simple development policy: use the svn trunk as the main (and basically only) branch of development. This has worked fine as long as we could afford to always only have a single branch of development. Now we have a lot more users and we have to ensure that there is a stable release where we can also pick urgent/important fixes. So we have to switch policy.
-
-While we do this at the same time that we switch from svn to git, the two are only loosely related. We would have had to start using release branches anyway. Git is only making it less painful.
-
-bq. I have been trying to keep parallel stable release branches in svn, but had to delete them after a while because merging was much too difficult. Even with svn 1.6, it's not something that I enjoy doing. 
-
 The rules are not set in stone (yet :-)), we'll change them as we gather more experience.
 
-I think "this article":http://osteele.com/archives/2008/05/commit-policies makes good suggestions.
-
-??Tentative??
-
-h3. Development codeline: 
+h3. Development codeline (@pu@ branch): 
 * interim code changes may be checked in; 
 * affected components must be buildable. 
 
-h3. Release codeline (@rel_x_y@ branch): 
+h3. Release codeline (@next@ branch): 
 * software must build and pass regression tests before check-in; 
-* check-ins limited to bug fixes; 
-* no new features or functionality may be checked in; 
-* after check-in, branch is frozen until entire QA cycle is completed. 
 
-h3. Mainline (master branch): 
+h3. Mainline (@master@ branch): 
 * all components must compile and link, and pass regression tests; 
-* completed, tested new features may be checked in.
 
 These policies are for the official repository, of course. You can work in your own repository as you like, the only rule is that *you* are responsible for making all patches to apply cleanly on the official repository. The maintainers retain the right to refuse to apply anything that creates merge problems.
 
