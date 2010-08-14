@@ -20,6 +20,12 @@ h2. Headless testing
 
 We'd like to be able to run all tests headless (i.e. from the command line and without requiring human intervention).  Regular JUnit and Erlang tests can be run easily in this mode. Tests requiring code Eclipse classes need support for instantiating a workspace. Those requiring UI need also a X server to be running (in a server environment Xvfb can be used to fake it).
 
+*This info is work in progress! See it as notes, not as reference!*
+
 h3. Use Xvfb
 
 bc. Xvfb :1 -screen 0 1024x768x24 &
+
+h3. install needed plugins in Eclipse
+
+bc. java -jar plugins/org.eclipse.equinox.launcher_1.0.201.R35x_v20090715.jar -application org.eclipse.equinox.p2.director -artifactRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site -metadataRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site -installIU org.eclipse.swtbot.eclipse.feature.group -installIU org.eclipse.swtbot.eclipse.gef.feature.group -consoleLog
