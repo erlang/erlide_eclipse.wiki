@@ -1,0 +1,15 @@
+h2. Branching
+
+Earlier we used a simple development policy: use the svn trunk as the main (and basically only) branch of development. This has worked fine as long as we could afford to always only have a single branch of development. Now we have a lot more users and we have to ensure that there is a stable release where we can also pick urgent/important fixes. So we have to switch policy.
+
+While we do this at the same time that we switch from svn to git, the two are only loosely related. We would have had to start using release branches anyway. Git is only making it less painful.
+
+bq. I have been trying to keep parallel stable release branches in svn, but had to delete them after a while because merging was much too difficult. Even with svn 1.6, it's not something that I enjoy doing. 
+
+The rules are not set in stone (yet :-)), we'll change them as we gather more experience.
+
+To be defined...
+
+h3. the erlide/erlide repository is the official one
+
+h3. Use different branches for different fixes/features
