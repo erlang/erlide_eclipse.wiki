@@ -17,6 +17,7 @@ Want to get hacking on erlIDE, read:
 * [[Merging with Git]]
 * [[Contributing via Email]]
 * [[Git Hacks]]
+* [[Development policies]]
 * [[Building erlide]]
 * [[Testing erlide]]
 * [[Creating a release]]
