@@ -1,5 +1,3 @@
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
-
 So you've read "[[Working with Git]]" and have your fork of the erlide repository. You're way ahead of things because you've also read "[[Contributing a Bug Fix]]" and perhaps contributed a bug fix or two. Well, now you've reached the point where you need to fix a bug in a maintenance branch. This document is for you.
 
 In erlide, a “maintenance branch” is a Git branch that is used to maintain a major release of erlide, as well as older releases. As of this writing, the maintenance branch is "rev_0_6":rev_0_6, where we maintain the code for erlide 0.6.x. There are also branches for older unmaintained branches. You may ignore those.
