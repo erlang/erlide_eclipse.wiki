@@ -13,7 +13,7 @@ git pull upstream master
 What you've done here is to check out the master branch and to make sure that you have all the latest changes from both your forked repository on GitHub and from the erlide project's upstream repository. Now you're ready to fix the bug. All you have to do is create a new branch and start hacking:
 
 <pre>
-git checkout -b 1449
+git checkout -b #1449
 </pre>
 
 This command creates a new local branch named “#1449” and checks it out. I've named it as such for the bug number. And I say “local branch” because it only exists in the local repository; think of it as a working branch to be used just for the duration of fixing the bug. So now, go ahead and fix it! As you work, commit early and commit often. You can use @git add@ to add one or more files to commit and then commit them:
