@@ -12,17 +12,17 @@ I think "this article":http://osteele.com/archives/2008/05/commit-policies makes
 
 ??Tentative??
 
-*Development codeline:* 
-  interim code changes may be checked in; 
-affected components must be buildable. 
-*Release codeline:* 
-software must build and pass regression tests before check-in; 
-check-ins limited to bug fixes; 
-no new features or functionality may be checked in; 
-after check-in, branch is frozen until entire QA cycle is completed. 
-*Mainline:* 
-all components must compile and link, and pass regression tests; 
-completed, tested new features may be checked in.
+h3. Development codeline: 
+* interim code changes may be checked in; 
+* affected components must be buildable. 
+h3. Release codeline: 
+* software must build and pass regression tests before check-in; 
+* check-ins limited to bug fixes; 
+* no new features or functionality may be checked in; 
+* after check-in, branch is frozen until entire QA cycle is completed. 
+h3. Mainline: 
+* all components must compile and link, and pass regression tests; 
+* completed, tested new features may be checked in.
 
 h1. Branching
 
