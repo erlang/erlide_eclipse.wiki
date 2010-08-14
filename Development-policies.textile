@@ -40,8 +40,7 @@ h1. Versioning
 
 As from version 0.7 we use the following version number system (examples from "Cairo":http://cairographics.org/manual/cairo-version-info.html):
 
-bq. We use a three-part version number scheme. In this scheme, we use even vs. odd numbers to distinguish fixed points in the software
-vs. in-progress development, (such as from git instead of a tar file, or as a "snapshot" tar file as opposed to a "release" tar file).
+bq. We use a three-part version number scheme. In this scheme, we use even vs. odd numbers to distinguish fixed points in the software vs. in-progress development, (such as from git instead of a tar file, or as a "snapshot" tar file as opposed to a "release" tar file).
 
 pre.  _____ Major. 
 /  ___ Minor. Even/Odd = Release/Snapshot (tar files) or Branch/Head (git)
