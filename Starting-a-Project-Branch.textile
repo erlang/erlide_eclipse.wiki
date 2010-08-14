@@ -1,5 +1,3 @@
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
-
 So you've been "hacking on erlide":start for a while, "fixed a few bugs":bugs in the master branch *and* "in a maintenance branch":branch, and now you're ready to take on a big project. Perhaps you've been accepted in the "Google Summer of Code":GSoC, or have a dire need to add support for a new fancy feature. Yep, you're ready for a major erlide undertaking, and therefore your own branch.
 
 [start]working-with-git
