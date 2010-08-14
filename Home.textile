@@ -9,8 +9,6 @@ Not written yet...
 
 h2. Hacking erlide
 
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. It is adapted from the pages written by "David E. Wheeler":http://github.com/theory/ for "bricolage":http://wiki.github.com/bricoleurs/bricolage. 
-
 Want to get hacking on erlIDE, read:
 * [[Working with Git]]. 
 * [[Contributing a Bug Fix]]
