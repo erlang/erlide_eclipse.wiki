@@ -8,27 +8,24 @@ It's important to fix bugs in the current maintenance branch because a lot of pe
 
 First, change directories into your checkout of your fork of the erlide repository, and create a local branch to track the branch maintained upstream:
 
-<pre>
+bc..
 cd erlide
 git fetch origin
 git checkout --track -b rev_0_6 origin/rev_0_6
-</pre>
 
-The call to @git fetch origin@ makes sure that you have copies of all the remote branchs. Then the call to @git checkout@ creates a new local branch, named "rev_0_6", and sets it to track the branch of the same name stored in your fork of erlide. This means that when you make changes to your local rev_0_6 branch and push them back to GitHub, they'll be pushed to the remote rev_0_6 branch.
+p. The call to @git fetch origin@ makes sure that you have copies of all the remote branchs. Then the call to @git checkout@ creates a new local branch, named "rev_0_6", and sets it to track the branch of the same name stored in your fork of erlide. This means that when you make changes to your local rev_0_6 branch and push them back to GitHub, they'll be pushed to the remote rev_0_6 branch.
 
 You only need to create the local tracking branch once in your local repository. Once that's done, you can always switch to it in the future using @git checkout@:
 
-<pre>
+bc.. 
 git checkout rev_0_6
 git pull origin
-</pre>
 
-Now you're ready to go ahead and fix the bugs, push them to your fork (@git push@ will push to the tracked fork), send pull requests, and all the rest, as described in "[[Contributing a Bug Fix]]". When you're done, you can always switch back to the master branch simply by checking it out:
+p. Now you're ready to go ahead and fix the bugs, push them to your fork (@git push@ will push to the tracked fork), send pull requests, and all the rest, as described in "[[Contributing a Bug Fix]]". When you're done, you can always switch back to the master branch simply by checking it out:
 
-<pre>
+bc..
 git checkout master
-</pre>
 
-Yep, that's really all there is to working with existing branches. Have fun!
+p. Yep, that's really all there is to working with existing branches. Have fun!
 
 bq. This page is adapted from the pages written by "David E. Wheeler":http://github.com/theory/ for "bricolage":http://wiki.github.com/bricoleurs/bricolage and is covered by a "Creative Commons":http://creativecommons.org/licenses/by-nc/3.0/ license. *Thanks a lot!*
