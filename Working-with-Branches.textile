@@ -21,8 +21,7 @@ git pull origin
 
 p. Now you're ready to go ahead and fix the bugs, push them to your fork (@git push@ will push to the tracked fork), send pull requests, and all the rest, as described in "[[Contributing a Bug Fix]]". When you're done, you can always switch back to the master branch simply by checking it out:
 
-bc..
-git checkout master
+bc. git checkout master
 
 p. Yep, that's really all there is to working with existing branches. Have fun!
 
