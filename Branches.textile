@@ -24,7 +24,23 @@ h2. later
 
 Some finished features may require other functionality that we don't plan to implement soon (it may be too complicated or the specifications aren't okay or we have to await some OTP fix). These will be kept here so that we don't have to track of them whenever we make a release.
 
-@later@ will be rebased whenever @pu@ is.
+@later@ will be rebased whenever @pu@ is (or at least whenever there is a new release).
+
+h1. Release branches
+
+There are also a few branches that will be used to track what is actually released. They are mostly interesting for the Shade project and are useful if there are critical bugfixes that need to be build in released versions, without having to rebase @master@ or @next@.
+
+h2. shade_prod
+
+Points to @master@ unless there have been some critical bugfixes deployed in the released stable version.
+
+h2. shade_beta
+
+Points to @next@ unless there have been some critical bugfixes deployed in the released beta version.
+
+h2. shade_alpha
+
+Points to the contents of what is going to be include in the next beta, until it passes acceptance tests. 
 
 h1. Local bugfix branches
 
