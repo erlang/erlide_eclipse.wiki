@@ -26,3 +26,13 @@ bc. git checkout master
 p. Yep, that's really all there is to working with existing branches. Have fun!
 
 bq. This page is adapted from the pages written by "David E. Wheeler":http://github.com/theory/ for "bricolage":http://wiki.github.com/bricoleurs/bricolage and is covered by a "Creative Commons":http://creativecommons.org/licenses/by-nc/3.0/ license. *Thanks a lot!*
+
+h3. Practical advice
+
+Some things that I do to make the administration a little easier:
+
+* In my own github fork I removed the next,pu and later branches. There is only master and my workbranches. This is because "my" next and pu were just following the ones from upstream, so it's just as well to use the upstream branches (which happens only when merging).
+* When a branch is delivered to master or next, I also remove it from my github fork (with @git push vlad :branch-name@). Old branches cause confusion (is this to be kept or old junk? do I need to rebase it?)
+* I always do merges from workbranches to master/next/pu, never in the other direction. If that becomes necessary because of some serious problem, I would rebase the workbranches instead. Minimizing cross-merges leads to much less headache when merging.
+
+
