@@ -1,0 +1,33 @@
+bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
+
+If for some reason you're not keen on "getting a GitHub account":signup and "forking Bricolage":forking in order to contribute, you can still contribute to erlide the old-fashioned way. Here's what to do:
+
+[signup]https://github.com/signup/
+[forking]contributing-a-bug-fix
+
+First, clone the public copy of the "core repository":master directly:
+
+[master]http://github.com/erliders/erlide/tree/master
+
+<pre>
+git clone git://github.com/erliders/erlide.git
+</pre>
+
+Now go ahead and make your changes as described in [[Contributing a Bug Fix]]. Once you've got things where you want them, you'll need to generate a patch to send to the "developers mail list":archives (subscribe "here":subscribe). Git conveniently provides "git-format-patch":patch for this purpose:
+
+[archives]https://sourceforge.net/mailarchive/forum.php?forum_name=erlide-devel
+[subscribe]erlide-devel@lists.sourceforge.net
+[patch]http://www.kernel.org/pub/software/scm/git/docs/git-format-patch.html
+
+<pre>
+git format-patch origin
+</pre>
+
+This will extract all commits in the current branch but not in the origin branch and save them in multiple files, one per commit, formatted to resemble UNIX mailbox format. You can then use "git-send-mail":mail to send the patches off to the mail list. There, a core developer can integrate them as appropriate with "git-am":am.
+
+[mail]http://www.kernel.org/pub/software/scm/git/docs/git-send-email.html
+[am]http://www.kernel.org/pub/software/scm/git/docs/git-am.html
+
+As of this writing, no one has done this yet, so please feel free to fill in details based on your experiences.
+
+bq. This page is adapted from the pages written by "David E. Wheeler":http://github.com/theory/ for "bricolage":http://wiki.github.com/bricoleurs/bricolage and is covered by a "Creative Commons":http://creativecommons.org/licenses/by-nc/3.0/ license. *Thanks a lot!*
