@@ -5,10 +5,10 @@ If for some reason you're not keen on "getting a GitHub account":signup and "for
 
 First, clone the public copy of the "core repository":master directly:
 
-[master]http://github.com/erliders/erlide/tree/master
+[master]http://github.com/erlide/erlide/tree/master
 
 <pre>
-git clone git://github.com/erliders/erlide.git
+git clone git://github.com/erlide/erlide.git
 </pre>
 
 Now go ahead and make your changes as described in [[Contributing a Bug Fix]]. Once you've got things where you want them, you'll need to generate a patch to send to the "developers mail list":archives (subscribe "here":subscribe). Git conveniently provides "git-format-patch":patch for this purpose:
