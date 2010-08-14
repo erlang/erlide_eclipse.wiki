@@ -20,7 +20,7 @@ This command creates a new local branch named “#1449” and checks it out. I'v
 
 <pre>
 git add path/to/file.java
-git commit -m 'Fixed typo in `file.java`.
+git commit -m 'Fixed typo in `file.java`.'
 </pre>
 
 Or, to commit all your current changes at once, just use @git commit -a@:
@@ -33,7 +33,7 @@ Note that you can use "GitHub-Flavored Markdown":markdown in your commit message
 
 [messages]http://www.tpope.net/node/106
 
-Also, there are "some":svn "great":magic "tutorials":tutorial and "howtows":howtwo "out":book "there":everyday, so check them out for more on day-to-day use of Git. Overall, you'll want to commit in lots of small commits rather than one big final commit, so that you can easily go back and change things if you need to.
+Also, there are "some":svn "great":magic "tutorials":tutorial and "howtos":howto "out":book "there":everyday, so check them out for more on day-to-day use of Git. Overall, you'll want to commit in lots of small commits rather than one big final commit, so that you can easily go back and change things if you need to.
 
 [markdown]http://github.github.com/github-flavored-markdown/
 [svn]http://git.or.cz/course/svn.html
