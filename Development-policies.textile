@@ -30,7 +30,7 @@ h2. Commit policies
 
 The rules are not set in stone (yet :-)), we'll change them as we gather more experience.
 
-h3. Development codeline (@pu@ branch): 
+h3. Development codeline (@pu@ and @later@ branches): 
 * interim code changes may be checked in; 
 * affected components must be buildable. 
 
@@ -44,29 +44,34 @@ These policies are for the official repository, of course. You can work in your 
 
 h2. Versioning
 
-As from version 0.7 we use the following version number system (examples from "Cairo":http://cairographics.org/manual/cairo-version-info.html):
+Please note that as we approach version 0.9, the next one after it may well be 0.10 and not 1.0. We have not decided about that yet.
 
-bq. We use a three-part version number scheme. In this scheme, we use even vs. odd numbers to distinguish fixed points in the software vs. in-progress development, (such as from git instead of a tar file, or as a "snapshot" tar file as opposed to a "release" tar file).
+*work in progress, not decided yet*
 
-pre.  _____ Major. 
-/  ___ Minor. Even/Odd = Release/Snapshot (tar files) or Branch/Head (git)
-| /  _ Micro. Even/Odd = Tar-file/git
-| | /
-1.0.0
+As from version 0.8 we use the following version number system (examples from "Cairo":http://cairographics.org/manual/cairo-version-info.html):
+
+bq. We use a four-part version number scheme. In this scheme, we use even vs. odd numbers to distinguish fixed points in the software vs. in-progress development.
+
+pre.  _____ major. 
+/  ___ minor: even = release; odd = snapshot.
+| /  _ micro: even = stable; odd = unstable.
+| | /  qualifier: is a timestamp and may contain other info (to be defined later)
+| | | /
+1.0.0.qualifier
 
 Here are a few examples of versions that one might see.
 
 pre. Releases
 --------
-1.0.0 - A major release
+1.0.0 - A stable release
 1.0.2 - A subsequent maintenance release
-1.2.0 - Another major release
+1.2.0 - Another stable release
 .
 Snapshots
 ---------
 1.1.2 - A snapshot (working toward the 1.2.0 release)
 .
-In-progress development (eg. from git)
---------------------------------------
-1.0.1 - Development on a maintenance branch (toward 1.0.2 release)
-1.1.1 - Development on head (toward 1.1.2 snapshot and 1.2.0 release)
+In-progress development
+--------------------------------
+1.0.1 - Beta testing on the future 1.0.2 release
+1.1.1 - Beta testing on the future 1.0.2 release
