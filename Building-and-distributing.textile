@@ -1,8 +1,8 @@
 ??Incomplete?? 
 
 bq. TODO: 
-* describe update_plugin_versions.sh
-* describe update sites structure (main, beta, alpha)
+* describe update_plugin_versions.erl
+* describe update sites structure (main, beta, nightly)
 * describe build server setup (jobs)
 
 h2. Running from inside Eclipse
@@ -13,10 +13,8 @@ More detailed description will follow.
 
 h2. Headless build
 
-Building is done with Ant. The @org.erlide.build@ project contains all the necessary scripts and information.
-
-The reason it's not working to build from inside Eclipse (with "Export plugin") is that I couldn't find a way to configure the Erlang compiler. The build scripts define some variables to take care of that. If you know a way to do that, please let us know.
+Building is done with Buckminster. The @org.erlide.site@ project contains all the necessary scripts and more detailed information.
 
 h3. Automatic builds 
 
-We have a "Hudson":http://hudson.dev.java.net server set up to do automatic builds. At the moment it builds only from the official master, we have to extend that to all release branches.
+We have a "Hudson":http://hudson.dev.java.net server set up to do automatic builds. 
