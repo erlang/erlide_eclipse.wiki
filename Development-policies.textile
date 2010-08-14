@@ -6,6 +6,26 @@ Proper handling of line endings is very important! We don't want to get diffs on
 
 Please make sure that you set your core.autocrlf setting properly: @git config --add core.autocrlf input@ on Linux/OSX, @git config --add core.autocrlf true@ on Windows.
 
+h2. Code formatting and cleanup
+
+Please set up the Java formatting to the Eclipse default. For CleanUp and SaveActions, please use 
+
+bq. 
+Change non static accesses to static members using declaring type
+Change indirect accesses to static members to direct accesses
+Remove 'this' qualifier for non static field accesses
+Remove 'this' qualifier for non static method accesses
+Convert control statement bodies to block
+Add final modifier to private fields
+Add final modifier to method parameters
+Remove unused imports
+Add missing '@Override' annotations
+Add missing '@Deprecated' annotations
+Remove unnecessary casts
+Remove unnecessary '$NON-NLS$' tags
+Remove trailing white spaces on all lines
+Correct indentation
+
 h2. Commit policies
 
 The rules are not set in stone (yet :-)), we'll change them as we gather more experience.
