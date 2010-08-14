@@ -38,8 +38,32 @@ These policies are for the official repository, of course. You can work in your 
 
 h1. Versioning
 
-As from version 0.7 we use the following version number system:
+As from version 0.7 we use the following version number system (examples from "Cairo":http://cairographics.org/manual/cairo-version-info.html):
 
-bq. Minor version numbers are even for stable releases and odd for development releases.
+bq. erlide has a three-part version number scheme. In this scheme, we use
+even vs. odd numbers to distinguish fixed points in the software
+vs. in-progress development, (such as from git instead of a tar file,
+or as a "snapshot" tar file as opposed to a "release" tar file).
 
-This means that if the latest stable release is 0.8, then accepted new fixes are put into rel_0_9 which is a moving target. When 0.9 is done with, it will be released as 0.10 (or 1.0).
+pre.  _____ Major. 
+/  ___ Minor. Even/Odd = Release/Snapshot (tar files) or Branch/Head (git)
+| /  _ Micro. Even/Odd = Tar-file/git
+| | /
+1.0.0
+
+Here are a few examples of versions that one might see.
+
+pre. Releases
+--------
+1.0.0 - A major release
+1.0.2 - A subsequent maintenance release
+1.2.0 - Another major release
+
+pre. Snapshots
+---------
+1.1.2 - A snapshot (working toward the 1.2.0 release)
+
+pre. In-progress development (eg. from git)
+--------------------------------------
+1.0.1 - Development on a maintenance branch (toward 1.0.2 release)
+1.1.1 - Development on head (toward 1.1.2 snapshot and 1.2.0 release)
