@@ -3,7 +3,6 @@ h2. Getting Started
 * [[Installing]]
 * [[Definitions]]
 * [[Recommended reading]]
-* [[Installation]]
 * [[Tutorials]]
 
 h2. Hacking erlide
