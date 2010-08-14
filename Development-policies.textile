@@ -20,10 +20,12 @@ The rules are not set in stone (yet :-)), we'll change them as we gather more ex
 
 h3. The official repository 
 
-* *The official repository is "erlide/erlide":http://github.com/erlide/erlide*
-
-* *Release branches are named rel_x_y*
+* The official repository is "erlide/erlide":http://github.com/erlide/erlide
+* The master branch is the bleeding edge, contains the latest and greatest code. 
+May 
+* Release branches are named rel_x_y
 
 h3. Your fork (recommendations)
 
-* * *Use different branches for different fixes/features*
+* *Use different branches for different fixes/features*
+If you keep different (independent) fixes separate it is much easier to get just one of them into a release. 
