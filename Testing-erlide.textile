@@ -4,14 +4,13 @@ When submitting a patch, if you can't provide a basic test, please describe in d
 
 h2. Test frameworks
 
-For Java, we use JUnit. Some related frameworks are evaluated, like mockito and jbehave.
+* For Java, we use JUnit. Some related frameworks are evaluated, like mockito and jbehave.
+* For Eclipse UI tests, we use SWTBot.
+* For Erlang, we use eunit. 
 
-For Erlang, we use eunit. 
-
-There are three kinds of tests:
-* regular JUnit and Erlang tests that don't require any Eclipse classes
-* tests that require Eclipse core classes (no UI)
-* test the require Eclipse UI classes
+There are two kinds of tests:
+# regular JUnit and Erlang tests that don't require any Eclipse classes. These will run fast.
+# tests that require Eclipse classes. These need to start Eclipse instances, so they will be slower. 
 
 h2. Test projects
 
@@ -20,3 +19,7 @@ There are a number of plugin fragment projects (one for each plugin) that should
 h2. Headless testing
 
 We'd like to be able to run all tests headless (i.e. from the command line and without requiring human intervention).  Regular JUnit and Erlang tests can be run easily in this mode. Tests requiring code Eclipse classes need support for instantiating a workspace. Those requiring UI need also a X server to be running (in a server environment Xvfb can be used to fake it).
+
+h3. Use Xvfb
+
+bc. Xvfb :1 -screen 0 1024x768x24 &
