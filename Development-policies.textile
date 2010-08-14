@@ -1,3 +1,12 @@
+h2. Line endings
+
+Proper handling of line endings is very important! We don't want to get diffs on every line just because someone checked in CRLFs... 
+
+*Any submitted patch that has line endings problems will be rejected automatically!*
+
+Please make sure that you set your core.autocrlf setting properly: <pre>input</pre> on Linux/OSX, <pre>true</pre> on Windows.
+
+
 h2. Branching
 
 Earlier we used a simple development policy: use the svn trunk as the main (and basically only) branch of development. This has worked fine as long as we could afford to always only have a single branch of development. Now we have a lot more users and we have to ensure that there is a stable release where we can also pick urgent/important fixes. So we have to switch policy.
