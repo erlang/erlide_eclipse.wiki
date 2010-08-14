@@ -4,7 +4,7 @@ When submitting a patch, if you can't provide a basic test, please describe in d
 
 h2. Test frameworks
 
-* For Java, we use JUnit. Some related frameworks are evaluated, like mockito and jbehave.
+* For Java, we use JUnit. Some related frameworks are evaluated, like mockito, hamcrest and jbehave.
 * For Eclipse UI tests, we use SWTBot.
 * For Erlang, we use eunit. 
 
