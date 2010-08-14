@@ -1,13 +1,12 @@
-h2. Line endings
+h1. Line endings
 
 Proper handling of line endings is very important! We don't want to get diffs on every line just because someone checked in CRLFs... 
 
 *Any submitted patch that has line endings problems will be rejected automatically!*
 
-Please make sure that you set your core.autocrlf setting properly: <pre>git config --add core.autocrlf input</pre> on Linux/OSX, <pre>git config --add core.autocrlf true</pre> on Windows.
+Please make sure that you set your core.autocrlf setting properly: @git config --add core.autocrlf input@ on Linux/OSX, @git config --add core.autocrlf true@ on Windows.
 
-
-h2. Branching
+h1. Branching
 
 Earlier we used a simple development policy: use the svn trunk as the main (and basically only) branch of development. This has worked fine as long as we could afford to always only have a single branch of development. Now we have a lot more users and we have to ensure that there is a stable release where we can also pick urgent/important fixes. So we have to switch policy.
 
@@ -17,8 +16,14 @@ bq. I have been trying to keep parallel stable release branches in svn, but had 
 
 The rules are not set in stone (yet :-)), we'll change them as we gather more experience.
 
-To be defined...
+??Incomplete??
 
-h3. The official repository is "erlide/erlide":http://github.com/erlide/erlide
+h3. The official repository 
 
-h3. Use different branches for different fixes/features
+* *The official repository is "erlide/erlide":http://github.com/erlide/erlide*
+
+* *Release branches are named rel_x_y*
+
+h3. Your fork (recommendations)
+
+* * *Use different branches for different fixes/features*
