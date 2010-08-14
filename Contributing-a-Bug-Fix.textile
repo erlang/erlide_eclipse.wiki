@@ -1,3 +1,5 @@
+bq. Use this method if your patch only contains a single commit. You can use @git rebase --interactive@ to squash to one commit before publishing the change.
+
 This is a simple exercise for those interested in contributing to erlide. Say that you find a bug in erlide, or decide to fix an existing bug reported in our "ticket tracker":Bugs. I'm assuming that the bug is in the main branch of the project, "master":master. Assuming that you have read [[Working with Git]] and are ready to start hacking on your forked repository, let's get started:
 
 [Bugs]http://erlide.assembla.com/spaces/erlide/tickets
