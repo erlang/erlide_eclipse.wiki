@@ -1,7 +1,6 @@
 h2. Getting Started
 
-Not written yet...
-
+* [[Installing]]
 * [[Definitions]]
 * [[Recommended reading]]
 * [[Installation]]
@@ -9,13 +8,19 @@ Not written yet...
 
 h2. Hacking erlide
 
-Want to get hacking on erlide, read:
+So you want to get hacking on erlide. If you know your way around Git, read the following (shamelessly adapted from the erlang/otp pages):
+* [[Branches]]
+* [[Submitting patches]]
+
+If you're new with Git, please read:
 * [[Working with Git]]. 
 * [[Contributing a Bug Fix]]
 * [[Working with Branches]]
 * [[Starting a Project Branch]]
 * [[Merging with Git]]
 * [[Contributing via Email]]
+
+For everybody:
 * [[Git Tools and Hacks]]
 * [[Development policies]]
 * [[Building erlide]]
