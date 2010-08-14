@@ -28,4 +28,11 @@ bc. Xvfb :1 -screen 0 1024x768x24 &
 
 h3. install needed plugins in Eclipse
 
-bc. java -jar plugins/org.eclipse.equinox.launcher_1.0.201.R35x_v20090715.jar -application org.eclipse.equinox.p2.director -artifactRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site -metadataRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site -installIU org.eclipse.swtbot.eclipse.feature.group -installIU org.eclipse.swtbot.eclipse.gef.feature.group -consoleLog
+bc. # use one single row!
+java -jar plugins/org.eclipse.equinox.launcher_1.0.201.R35x_v20090715.jar 
+-application org.eclipse.equinox.p2.director 
+-artifactRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site 
+-metadataRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site 
+-installIU org.eclipse.swtbot.eclipse.feature.group 
+-installIU org.eclipse.swtbot.eclipse.test.junit4.feature.group 
+-consoleLog
