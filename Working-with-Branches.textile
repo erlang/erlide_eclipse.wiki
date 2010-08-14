@@ -8,8 +8,7 @@ It's important to fix bugs in the current maintenance branch because a lot of pe
 
 First, change directories into your checkout of your fork of the erlide repository, and create a local branch to track the branch maintained upstream:
 
-bc..
-cd erlide
+bc. cd erlide
 git fetch origin
 git checkout --track -b rev_0_6 origin/rev_0_6
 
@@ -17,8 +16,7 @@ p. The call to @git fetch origin@ makes sure that you have copies of all the rem
 
 You only need to create the local tracking branch once in your local repository. Once that's done, you can always switch to it in the future using @git checkout@:
 
-bc.. 
-git checkout rev_0_6
+bc. git checkout rev_0_6
 git pull origin
 
 p. Now you're ready to go ahead and fix the bugs, push them to your fork (@git push@ will push to the tracked fork), send pull requests, and all the rest, as described in "[[Contributing a Bug Fix]]". When you're done, you can always switch back to the master branch simply by checking it out:
