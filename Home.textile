@@ -9,7 +9,7 @@ Not written yet...
 
 h2. Hacking erlide
 
-Want to get hacking on erlIDE, read:
+Want to get hacking on erlide, read:
 * [[Working with Git]]. 
 * [[Contributing a Bug Fix]]
 * [[Working with Branches]]
