@@ -50,7 +50,7 @@ git config --global color.status auto
 git config --global color.branch auto
 </pre>
 
-If you're familiar with Subversion, I highly recommend that you check out the "Git-SVN Crash Course":Crash for more details like this.
+If you're familiar with Subversion, I highly recommend that you check out the "Git-SVN Crash Course":Crash for more details like this. The [[Git Tools and Hacks]] page might provide useful information too.
 
 [Crash]http://git.or.cz/course/svn.html
 
