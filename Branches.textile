@@ -36,11 +36,11 @@ Points to @master@ unless there have been some critical bugfixes deployed in the
 
 h2. @shade_beta@
 
-Points to @next@ unless there have been some critical bugfixes deployed in the released beta version.
+Points to the version released on beta (@next@ at that moment). May diverge from the original position if there are critical bugfixes deployed in the beta.
 
 h2. @shade_alpha@
 
-Points to the contents of what is going to be include in the next beta, until it passes acceptance tests. 
+Points to the contents of what is going to be include in the next beta, until it passes acceptance tests. It is not used outside this time window.
 
 h1. Local bugfix branches
 
