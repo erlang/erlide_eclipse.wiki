@@ -13,4 +13,8 @@ Whenever a fix is done or a feature is implemented, it is merged in @pu@. At the
 
 Then a stable release is built from @master@ and an unstable release from @next@.
 
-bq. TODO: describe shade_* branches; describe update_plugin_versions.sh
+bq. TODO: 
+* describe shade_* branches 
+* describe update_plugin_versions.sh
+* describe update sites structure (main, beta, alpha)
+* describe build server setup (jobs)
