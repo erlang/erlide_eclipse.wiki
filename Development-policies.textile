@@ -8,26 +8,6 @@ Please make sure that you set your core.autocrlf setting properly: @git config -
 
 h1. Commit policies
 
-I think "this article":http://osteele.com/archives/2008/05/commit-policies makes good suggestions.
-
-??Tentative??
-
-h3. Development codeline: 
-* interim code changes may be checked in; 
-* affected components must be buildable. 
-
-h3. Release codeline: 
-* software must build and pass regression tests before check-in; 
-* check-ins limited to bug fixes; 
-* no new features or functionality may be checked in; 
-* after check-in, branch is frozen until entire QA cycle is completed. 
-
-h3. Mainline: 
-* all components must compile and link, and pass regression tests; 
-* completed, tested new features may be checked in.
-
-h1. Branching
-
 Earlier we used a simple development policy: use the svn trunk as the main (and basically only) branch of development. This has worked fine as long as we could afford to always only have a single branch of development. Now we have a lot more users and we have to ensure that there is a stable release where we can also pick urgent/important fixes. So we have to switch policy.
 
 While we do this at the same time that we switch from svn to git, the two are only loosely related. We would have had to start using release branches anyway. Git is only making it less painful.
@@ -36,25 +16,25 @@ bq. I have been trying to keep parallel stable release branches in svn, but had 
 
 The rules are not set in stone (yet :-)), we'll change them as we gather more experience.
 
-??Incomplete??
+I think "this article":http://osteele.com/archives/2008/05/commit-policies makes good suggestions.
 
-h2. The official repository 
+??Tentative??
 
-h3. The official repository is "erlide/erlide":http://github.com/erlide/erlide
+h3. Development codeline: 
+* interim code changes may be checked in; 
+* affected components must be buildable. 
 
-h3.  The master branch is the bleeding edge, contains the latest and greatest code. 
+h3. Release codeline (@rel_x_y@ branch): 
+* software must build and pass regression tests before check-in; 
+* check-ins limited to bug fixes; 
+* no new features or functionality may be checked in; 
+* after check-in, branch is frozen until entire QA cycle is completed. 
 
-Until we have in place comprehensive automatic tests, it may be unstable.
+h3. Mainline (master branch): 
+* all components must compile and link, and pass regression tests; 
+* completed, tested new features may be checked in.
 
-h3.  Release branches are named @rel_x_y@, with x and y being the major and minor version numbers
-
-They contain the official codebase, more or less stable according to the version number (see above).
-
-h2. Your fork (recommendations)
-
-h3. Use different branches for different fixes/features
-
-If you keep different (independent) fixes separate it is much easier to get just one of them into a release. 
+These policies are for the official repository, of course. You can work in your own repository as you like, the only rule is that *you* are responsible for making all patches to apply cleanly on the official repository. The maintainers retain the right to refuse to apply anything that creates merge problems.
 
 h1. Versioning
 
