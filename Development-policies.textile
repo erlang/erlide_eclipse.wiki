@@ -41,3 +41,5 @@ h1. Versioning
 As from version 0.7 we use the following version number system:
 
 bq. Minor version numbers are even for stable releases and odd for development releases.
+
+This means that if the latest stable release is 0.8, then accepted new fixes are put into rel_0_9 which is a moving target. When 0.9 is done with, it will be released as 0.10 (or 1.0).
