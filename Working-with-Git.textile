@@ -29,7 +29,7 @@ git config --global user.name "Your Name Comes Here"
 git config --global user.email you@yourdomain.example.com
 </pre>
 
-Set also the handling of line endings, because some of us are working on Windows and mixing line endings will create a mess.
+*Important!* Set also the handling of line endings, because some of us are working on Windows and mixing line endings will create a mess.
 On Linux/OSX:
 
 <pre>
