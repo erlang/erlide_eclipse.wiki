@@ -7,22 +7,20 @@ h2. Getting Started
 
 h2. Hacking erlide
 
-So you want to get hacking on erlide. If you know your way around Git, read the following (parts shamelessly adapted from the erlang/otp pages):
+|So you want to get hacking on erlide. If you know your way 
+around Git, read the following (parts shamelessly adapted 
+from the "erlang/otp":http://wiki.github.com/erlang/otp/ pages):
 * [[Release process]]
 * [[Branches]]
 * [[Submitting patches]]
-
-If you're new with Git, please read:
+* [[Git Tools and Hacks]]
+* [[Development policies]]
+* [[Building and distributing]]
+* [[Testing erlide]]
+* [[Creating a release]]|If you're new with Git, please read also:
 * [[Working with Git]]. 
 * [[Contributing a Bug Fix]]
 * [[Working with Branches]]
 * [[Starting a Project Branch]]
 * [[Merging with Git]]
-* [[Contributing via Email]]
-
-For everybody:
-* [[Git Tools and Hacks]]
-* [[Development policies]]
-* [[Building and distributing]]
-* [[Testing erlide]]
-* [[Creating a release]]
+* [[Contributing via Email]]|
