@@ -1,5 +1,3 @@
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
-
 This is a simple exercise for those interested in contributing to erlide. Say that you find a bug in erlide, or decide to fix an existing bug reported in our "ticket tracker":Bugs. I'm assuming that the bug is in the main branch of the project, "master":master. Assuming that you have read [[Working with Git]] and are ready to start hacking on your forked repository, let's get started:
 
 [Bugs]http://erlide.assembla.com/spaces/erlide/tickets
