@@ -58,12 +58,12 @@ pre. Releases
 1.0.0 - A major release
 1.0.2 - A subsequent maintenance release
 1.2.0 - Another major release
-
-pre. Snapshots
+.
+Snapshots
 ---------
 1.1.2 - A snapshot (working toward the 1.2.0 release)
-
-pre. In-progress development (eg. from git)
+.
+In-progress development (eg. from git)
 --------------------------------------
 1.0.1 - Development on a maintenance branch (toward 1.0.2 release)
 1.1.1 - Development on head (toward 1.1.2 snapshot and 1.2.0 release)
