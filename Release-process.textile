@@ -12,3 +12,5 @@ Whenever a fix is done or a feature is implemented, it is merged in @pu@. At the
 * @later@ is rebased on top of @pu@
 
 Then a stable release is built from @master@ and an unstable release from @next@.
+
+bq. TODO: describe shade_* branches; describe update_plugin_versions.sh
