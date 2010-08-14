@@ -23,22 +23,27 @@ Okay, done? Great, now you need to "provide your SSH key":http://github.com/guid
 Back? Excellent! One more thing to do: you need to "download and install":download Git and then configure it. At a minimum, you'll want to set up your name and email address. Git doesn't rely on usernames like Subversion or CVS; you have to give it the whole cigar. Here's how:
 
 [download]http://git-scm.com/download
+
 <pre>
 git config --global user.name "Your Name Comes Here"
 git config --global user.email you@yourdomain.example.com
 </pre>
 
-Set also the handling of line endings, because some of us are working on Windows and mixing line endings will create a mess:
+Set also the handling of line endings, because some of us are working on Windows and mixing line endings will create a mess.
 On Linux/OSX:
+
 <pre>
 git config --global core.autocrlf input
 </pre>
+
 On Windows:
+
 <pre>
 git config --global core.autocrlf true
 </pre>
 
 Just for the hell of it, you might want to turn on pretty colors, too, so that diffs, statuses, and branches are colored in your terminal:
+
 <pre>
 git config --global color.diff auto
 git config --global color.status auto
