@@ -1,7 +1,3 @@
-bq. We haven't decided yet if we are going to fully migrate to Git, but this information might be useful even so. 
-
-bq. Note also that this repository (vladdu/erlide_test) is NOT the one that will be the reference one!
-
 Welcome to the erlide Git repository. We hope you enjoy your stay. In the bad old days, the erlide repository was hosted by "SourceForge CVS":CVS. Later we migrated to "Subversion":SVN. Today, we're on GitHub, with all of the history from the SVN repository intact and ready for you to get hacking. So what are you waiting for? "Fork":Fork and push!
 
 [CVS]http://erlide.cvs.sourceforge.net/viewvc/erlide/erlide
