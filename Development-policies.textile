@@ -10,6 +10,6 @@ The rules are not set in stone (yet :-)), we'll change them as we gather more ex
 
 To be defined...
 
-h3. the erlide/erlide repository is the official one
+h3. The official repository is "erlide/erlide":http://github.com/erlide/erlide
 
 h3. Use different branches for different fixes/features
