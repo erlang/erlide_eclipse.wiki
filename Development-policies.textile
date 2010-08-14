@@ -22,8 +22,9 @@ h3. The official repository
 
 * The official repository is "erlide/erlide":http://github.com/erlide/erlide
 * The master branch is the bleeding edge, contains the latest and greatest code. 
-May 
-* Release branches are named rel_x_y
+Until we have in place comprehensive automatic tests, it may be unstable for short periods.
+* Release branches are named @rel_x_y@
+They contain stable codebases.
 
 h3. Your fork (recommendations)
 
