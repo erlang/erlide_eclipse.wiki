@@ -8,8 +8,8 @@ h2. next
 
 This is the current development branch. It includes all fixes and new features that we plan to include in the next release. 
 
-'Next' may be rebased when a new release is made, but typically it won't be. You may base topic branches on it, but at your own risk. We plan to deliver into master often enough that it won't be a problem to use master as a starting point.
+@next@ may be rebased when a new release is made, but typically it won't be. You may base topic branches on it, but at your own risk. We plan to deliver into master often enough that it won't be a problem to use master as a starting point.
 
 h2. pu (proposed updates)
 
-Here we gather all the proposed updates, so that they can be tested and evaluated before they are include in 'next'. It will be rebased frequently.
+Here we gather all the proposed updates, so that they can be tested and evaluated before they are include in @next@. It will be rebased frequently.
