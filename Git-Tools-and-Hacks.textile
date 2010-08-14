@@ -1,0 +1,8 @@
+h3. Eclipse integration
+
+The Eclipse Git plugin is yet in an alpha-phase. It is still useful to install so that the current branch's name is displayed in the project navigator.
+I will try the other functionality, but for a start I will use the command-line and/or TortoiseGit to interact with Git and I recommed that everybody does so.
+
+h3.  Shell Prompt
+
+See this "guide":http://github.com/guides/put-your-git-branch-name-in-your-shell-prompt to make git repo information show in your shell prompt.
