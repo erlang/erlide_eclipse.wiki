@@ -1,20 +1,32 @@
 ??Incomplete?? 
 
 bq. TODO: 
-* describe update_plugin_versions.erl
+* describe update_versions.erl
 * describe update sites structure (main, beta, nightly)
 * describe build server setup (jobs)
 
-h2. Running from inside Eclipse
+h2. Update sites
+
+There are three update sites:
+
+* http://erlide.org/update : contains all stable releases
+* http://erlide.org/update_beta : contains the release the will be promoted to stable once it passes acceptance tests. May be broken at times, but not for long.
+* http://erlide.org/update_nightly : contains the latest and greatest, but untested code. Use it at your own risk.
+
+h2. Building Erlide
+
+h3. From inside Eclipse
 
 You need to install a previous version of erlide in your development environment so that you can then run/debug the code from git. 
 
 More detailed description will follow.
 
-h2. Headless build
+h3. Headless 
 
 Building is done with Buckminster. The @org.erlide.site@ project contains all the necessary scripts and more detailed information.
 
-h3. Automatic builds 
+h4. Automatic builds 
 
-We have a "Hudson":http://hudson.dev.java.net server set up to do automatic builds. 
+We have a "Hudson":http://hudson.dev.java.net server set up to do automatic builds, at @http://ci.erlide.org:52825@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
+
+

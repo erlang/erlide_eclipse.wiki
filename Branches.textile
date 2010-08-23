@@ -24,7 +24,7 @@ h2. @later@
 
 Some finished features may require other functionality that we don't plan to implement soon (it may be too complicated or the specifications aren't okay or we have to await some OTP fix). These will be kept here so that we don't have to track of them whenever we make a release.
 
-@later@ will be rebased whenever @pu@ is (or at least whenever there is a new release).
+@later@ will be rebased whenever there is a new release.
 
 h1. Release branches
 
