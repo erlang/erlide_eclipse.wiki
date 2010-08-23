@@ -20,7 +20,7 @@ This is the current development branch. It includes all fixes and new features t
 
 Here we gather all the proposed updates, so that they can be tested and evaluated before they are include in @next@. It will be rebased frequently.
 
-h2. @later@
+h2. Postponed fixes branch @later@
 
 Some finished features may require other functionality that we don't plan to implement soon (it may be too complicated or the specifications aren't okay or we have to await some OTP fix). These will be kept here so that we don't have to track of them whenever we make a release.
 
