@@ -21,7 +21,8 @@ $ git push upstream next
 pre. $ git checkout master
 $ git merge --no-ff next
 $ git tag -a  vX -m “released vX”
-$ git push upstream master # --tags ?
+$ git push upstream master 
+$ git push upstream --tags 
 $ git checkout pu
 $ git merge --no-ff vX
 $ git push upstream pu
@@ -39,6 +40,7 @@ pre. $ git checkout master
 $ git merge --no-ff hotfix-X
 $ git tag -a vX -m “released vX”
 $ git push upstream master
+$ git push upstream --tags
 $ git checkout pu
 $ git merge --no-ff vX
 $ git push upstream pu
