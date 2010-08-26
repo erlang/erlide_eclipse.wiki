@@ -1,3 +1,5 @@
+bq. Modeled after http://nvie.com/git-model, but we are using branches a little differently, we need to think about it a little more.
+
 h3. Feature
 
 pre. $ git checkout -b features/Z pu
