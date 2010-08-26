@@ -3,7 +3,6 @@ h3. Feature
 pre. $ git checkout -b features/Z pu
 $ git push origin features/Z
 
-----
 pre. $ git checkout pu
 $ git merge --no-ff features/Z
 $ git push upstream pu
