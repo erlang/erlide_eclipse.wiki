@@ -1,9 +1,10 @@
 h3. Feature
 
-$ git checkout -b features/Z pu
+pre. $ git checkout -b features/Z pu
 $ git push origin features/Z
 
-$ git checkout pu
+----
+pre. $ git checkout pu
 $ git merge --no-ff features/Z
 $ git push upstream pu
 $ git branch -d features/Z
@@ -11,12 +12,13 @@ $ git push origin :features/Z
 
 h3. Release
 
-$ git checkout -b next pu
+pre. $ git checkout -b next pu
 $ org.erlide.site/update_versions.sh X run
 $ git commit -a -m "Bumped version number to X"
 $ git push upstream next
 
-$ git checkout master
+----
+pre. $ git checkout master
 $ git merge --no-ff next
 $ git tag -a  vX -m “released vX”
 $ git push upstream master # --tags ?
@@ -28,12 +30,13 @@ $ git push upstream :next
 
 h3. Hotfix
 
-$ git checkout -b hotfix-X master
+pre. $ git checkout -b hotfix-X master
 $ org.erlide.site/update_versions.sh X run
 $ git commit -a -m "Bumped version number to X"
 $ git commit -m "Fixed severe production problem"
 
-$ git checkout master
+----
+pre. $ git checkout master
 $ git merge --no-ff hotfix-X
 $ git tag -a vX -m “released vX”
 $ git push upstream master
