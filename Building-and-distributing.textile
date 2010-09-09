@@ -1,8 +1,6 @@
-??Incomplete?? 
 
 bq. TODO: 
 * describe update_versions.erl
-* describe update sites structure (main, beta, nightly)
 * describe build server setup (jobs)
 
 h2. Update sites
@@ -15,18 +13,19 @@ There are three update sites:
 
 h2. Building Erlide
 
-h3. From inside Eclipse
+Building is done using "Buckminster":http://eclipse.org/buckminster. Building with Buckminster has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project. Using regular PDE builds requires custom Ant callbacks in order to call anything else than the Java compiler.
 
-You need to install a previous version of erlide in your development environment so that you can then run/debug the code from git. 
+For headless builds, the @org.erlide.site@ project contains all the necessary scripts and more detailed information.
 
-More detailed description will follow.
+For building from inside Eclipse, right-click on @org.erlide.site@ and choose Buckminster->Invoke action... In the dialog, specify org.erlide.site/buckminster.properties as properties file and select @site.p2@ as action. [Note: this menu seems to be present in Eclipse 3.6 only...]
 
-h3. Headless 
-
-Building is done with Buckminster. The @org.erlide.site@ project contains all the necessary scripts and more detailed information.
-
-h4. Automatic builds 
+h3. Automatic builds 
 
 We have a "Hudson":http://hudson.dev.java.net server set up to do automatic builds, at @http://ci.erlide.org:52825@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
 
+h3. Dependent projects
+
+Projects that depend on erlide can be built any way they like, but there are some things that might be useful to know: 
+
+* if the project contains Erlang code, it needs to be built either with custom Ant callbacks, or with Buckminster. Otherwise the compiled Erlang code is not rebuilt and older versions may be included in the result.
 
