@@ -1,4 +1,3 @@
-
 bq. TODO: 
 * describe update_versions.erl
 * describe build server setup (jobs)
@@ -18,6 +17,8 @@ Building is done using "Buckminster":http://eclipse.org/buckminster. Building wi
 For headless builds, the @org.erlide.site@ project contains all the necessary scripts and more detailed information.
 
 For building from inside Eclipse, right-click on @org.erlide.site@ and choose Buckminster->Invoke action... In the dialog, specify org.erlide.site/buckminster.properties as properties file and select @site.p2@ as action. [Note: this menu seems to be present in Eclipse 3.6 only...]
+
+You must have an Erlang runtime called "R13B" configured on "Window->Erlang->Installed runtimes". If not, you will encounter "inconsistent project IDE backend is not created - check configuration!". If you have added the runtime after you have seen the error you must do a @buckmister.clean@
 
 h3. Automatic builds 
 
