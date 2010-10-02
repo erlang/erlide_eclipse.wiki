@@ -34,5 +34,6 @@ java -jar plugins/org.eclipse.equinox.launcher_1.0.201.R35x_v20090715.jar
 -artifactRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site 
 -metadataRepository http://download.eclipse.org/technology/swtbot/galileo/dev-build/update-site 
 -installIU org.eclipse.swtbot.eclipse.feature.group 
--installIU org.eclipse.swtbot.eclipse.test.junit4.feature.group 
+-installIU org.eclipse.swtbot.eclipse.test.junit4.feature.group
+-installIU org.eclipse.swtbot.ide.feature.group
 -consoleLog
