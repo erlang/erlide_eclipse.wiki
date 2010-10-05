@@ -1,4 +1,6 @@
-The branching policy changed 01.04.2010. This is the new one. See also [[Release process]] for details about the release process.
+The branching policy changed (again) 01.10.2010. This is the new one. See also [[Release process]] for details about the release process.
+
+bq. The description here doesn't match the one at [[Branch handling]]... we need to get these updated! 
 
 h1. Main branches
 
@@ -6,7 +8,7 @@ The branches from the main erlide repository.
 
 h2. @master@ 
 
-This branch points to the latest stable released version of erlide. It will never be rebased. Use it as a base for your topic branches.
+This branch points to the latest stable released version of erlide. It will never be rebased. 
 
 h2. @next@
 
