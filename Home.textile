@@ -8,6 +8,7 @@ h2. Getting Started
 h2. Hacking erlide
 
 So you want to get hacking on erlide. If you know your way around Git, read the following (parts shamelessly adapted from the "erlang/otp":http://wiki.github.com/erlang/otp/ pages):
+* [[Creating the repository]]
 * [[Release process]]
 * [[Branches]]
 * [[Submitting patches]]
