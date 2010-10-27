@@ -5,29 +5,24 @@
 ## Install Erlang/OTP (if you have not already)
 
 * _Ubuntu Linux_: run the following in Terminal:
-
-```bash
-    sudo apt-get update
-    sudo apt-get install erlang
-```
+        sudo apt-get update
+        sudo apt-get install erlang
 * _Windows_: run the Windows Installer for Erlang
 * _Mac OS X_: install MacPorts and then run the following in Terminal:
-
-    sudo port selfupdate
-    sudo port install erlang
+        sudo port selfupdate
+        sudo port install erlang
 
 ## Install Eclipse and ErlIDE
 
   1. Download Eclipse IDE for Java Developers
-  2. Extract it where you want to run it from (there is no installer, just an
-archive)
+  2. Extract it where you want to run it from (there is no installer, just an archive)
   3. Launch Eclipse by double-clicking eclipse (Linux), eclipse.exe (Windows),
 or Eclipse (Mac) in the eclipse folder
   4. Select Help (menu) -> Software Updates... (a dialog will appear)
   5. Click Add Site...(another dialog will appear)
-  6. Enter http://erlide.sourceforge.net/update into the Location field, then
+  6. Enter http://erlide.erlide.org/update into the Location field, then
 click OK (dialog will close)
-  7. Select the checkbox by http://erlide.org/update and click
+  7. Select the checkbox by `http://erlide.org/update` and click
 Install... (another dialog will appear)
   8. Select Next
   9. Select I accept ... radio button and click Finish (a progress dialog will
