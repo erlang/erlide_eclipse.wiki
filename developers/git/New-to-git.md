@@ -1,4 +1,4 @@
-If you're new with Git, you may find the following information useful:
+If you're new to Git, you may find the following information useful:
 
 * [[Working with Git]]. 
 * [[Contributing a Bug Fix]]

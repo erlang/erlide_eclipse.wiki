@@ -22,7 +22,8 @@ language has been slightly extended to cope with Unicode characters and encoding
 Checklist:
 
 * Did you configure it properly? See [[Configuration]]
-* ....
+* Is your local host name configured properly in /etc/hosts (or c:\Windows\System32\drivers\etc\hosts)?
+* Have you checked the cookie settings (see [[here|Concepts#cookies]])?
 
 [[Top|FAQ]]
 

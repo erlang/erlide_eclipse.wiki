@@ -1,45 +1,71 @@
-<table cellspacing="5px">
-<tr>
-<td width="50%">
-h1. Using erlide
-</td>
-<td width="50%">
-h1. Contributing to erlide
-</td>
-</tr>
+#### Welcome to our wiki!
+
+Here you will find the project's documentation. We moved it to this wiki so that it's easier to keep it updated. More, everybody can help us improve it! :-) If you would like to contribute more than small fixes, please consider cloning the wiki repository as described [[here|http://github.com/vladdu/erlide/wiki/_access]] and sending a pull request.
+
+In the beginning there will be many changes and updates and not all places where information is missing will be merked as such. Please have patience.
+
+<table>
 <tr valign="top">
 <td width="50%">
+
+h1. Using erlide
+
 h2. Getting started
 
-* [[Installing and updating]]
-* [[Configuring]]
+* [[Install and update]]
+* [[Configuration]]
 * Tutorials
-- [[Getting started|Tutorial 1]] by Eli Liang
-- [[Hello world|Tutorial 2]] by Alain O'Dea
-* [[Definitions]]
-* [[Recommended reading]]
+- [[Quick start|Tutorial Quick Start]] by Eli Liang
+- [[Hello world|Tutorial Hello World]] by Alain O'Dea
+* [[Features]]
 
-h2. Help
+h2. Need help?
 
-* [[FAQ]] - check out first if this is a known problem.
-* [[Get support]]
-* Found a bug? [[Write a ticket!|http://www.assembla.com/spaces/erlide/support/tickets]]
+* [[FAQ]] - check this out first.
+* Found a bug? [[Write a support ticket!|http://www.assembla.com/spaces/erlide/support/tickets]] Please attach (or email) logs retrieved with @Window -> Preferences -> Erlang -> Report problem@.
+
+h2. Reference
+
+* [[Concepts]]
+* [[Creating a project|Create project]]
+* [[Importing a project|Import project]]
+* [[Configuring a project]]
+* [[Editor view]]
+* [[Navigator view]]
+* [[Erlang search]]
+* [[Running and debugging Erlang code]]
 
 </td><td width="50%">
+
+h1. Contributing to erlide
+
+h2. Setting up the environment
+
+* [[Tools and requirements]]
+* [[Accessing the code]]
 
 h2. Hacking erlide
 
 So you want to get hacking on erlide. If you're new to Git, please read [[New to Git]]. If you know your way around it, read the following (parts shamelessly adapted from the [[erlang/otp|http://wiki.github.com/erlang/otp/]] pages):
 
-* [[Creating the repository]]
-* [[Release process]]
 * [[Branches]]
 * [[Submitting patches]]
 * [[Git Tools and Hacks]]
-* [[Development policies]]
-* [[Building and distributing]]
 * [[Testing erlide]]
+
+h2. Project management
+
+* [[Building and distributing]]
 * [[Creating a release]]
+
+* [[Release process]]
+* [[Development policies]]
+TBD
+* [[Plugin description]]
+* [[Development process]]
+* [[Source code management]]
+* [[Commit policies]]
+
 
 </td>
 </tr>
