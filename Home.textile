@@ -11,8 +11,7 @@ h1. Contributing to erlide
 <td width="50%">
 h2. Getting started
 
-* [[Installing]]
-* [[Updating to the latest version]]
+* [[Installing and updating]]
 * [[Configuring]]
 * Tutorials
 - [[Getting started|Tutorial 1]] by Eli Liang
