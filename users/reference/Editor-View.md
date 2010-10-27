@@ -1,13 +1,7 @@
-[Prev][1] Chapter 2. Reference [Next][2]
-
-* * *
-
-## Editor view
-
 The Erlang editor provides specialized features for editing Erlang related
 files.
 
-![[/images/view_editor.png|alt=editor view]]
+[[/images/view_editor.png|frame|alt=editor view]]
 
 Associated with the editor is an Erlang-specific [outline view][4], which
 shows the structure of the active `.erl` or `.hrl` file. It is updated as you
@@ -15,38 +9,11 @@ edit these files.
 
 The editor includes the following features:
 
-  * Syntax highlighting
-
-  * Content/code assist; auto completion of function calls, display of
+* Syntax highlighting
+* Content/code assist; auto completion of function calls, display of
 function documentation)
 
 The most common way to invoke the Erlang editor is to open a file from the
-Erlang Navigator. If you want to open an Erlang file by name, the keyboard
-shortcut is **Ctrl**+**Shift**+**R**.
-
-* * *
-
-[Prev][1]
-
-[Up][5]
-
- [Next][2]
-
-Configuring a project
-
-[Home][6]
-
- Running and debugging Erlang code
-
-   [1]: configure_project.html
-
-   [2]: running_project.html
-
-   [3]: ../images/view_editor.png
-
-   [4]: erlide_outline_view.html
-
-   [5]: reference.html
-
-   [6]: index.html
+Erlang Navigator. If you want to open an Erlang module by name, the keyboard
+shortcut is **Ctrl+Shift+M** or **Ctrl+Alt+Shift+M**.
 

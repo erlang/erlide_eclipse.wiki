@@ -1,4 +1,3 @@
-## Erlang search
 
 The Erlang searching support allows you to find definitions, references and
 occurrences of Erlang elements (functions, records, macros, type
@@ -19,13 +18,10 @@ The scope of the search is defined as:
 
   * **Workspace** - all projects and files in the workspace are included in
 this search
-
   * **Selected resources** - all elements selected in the erlang navigator are
 included
-
   * **Enclosing Projects** - the projects enclosing the currently selected
 elements
-
   * **Working Set** - only resources that belong to the chosen working set are
 included in this search
 
@@ -49,53 +45,13 @@ Search result
 
 There are three keyboard shortcuts for the search commands:
 
-Command Shortcut
-
-References
-
-Ctrl-Shift-G
-
-Definitions
-
-Ctrl-G
-
-Search dialog
-
-Ctrl-H
+* **Ctrl-Shift-G** References
+* **Ctrl-G** Definitions
+* **Ctrl-H** Search dialog
 
 There are currently some limitations in the searching: only fully specified
 functions (`module:function/arity`) can be matched, and included files are
 always searched for references (matching the include directives). Also, only
 files included in projects in the workspace are searched, not external modules
 nor external includes. Nevertheless, the erlang searching is already useful.
-
----
-
-[Prev][1]
-
-[Up][7]
-
- [Next][2]
-
-Erlang navigator view
-
-[Home][8]
-
- Chapter 3. Developer reference
-
-   [1]: navigator
-
-   [2]: developer_reference
-
-   [3]: /images/search_dialog.png
-
-   [4]: /images/search_ctxt_menu_1.png
-
-   [5]: /images/search_ctxt_menu_2.png
-
-   [6]: /images/search_result.png
-
-   [7]: reference
-
-   [8]: index
 

@@ -1,4 +1,3 @@
-
 ## Runtimes and backends
 
 In Erlide we often use the terms _runtime_ and _backend_. Here we will try to
@@ -47,8 +46,10 @@ specified in an Eclipse run or debug configuration.
 > In some environments, Java and Erlang don't look for the default
 `.erlang.cookie` file in the same places. This will result in failure to
 connect the two nodes. There are two ways to solve that:
+>
 > * check where the two VMs look for the file and make sure that identical
-copies are found in each place
+copies are found in each place. Usually this happens if the `HOME` variable points 
+to some other place than the real home, for example to `H:\` instead of `C:\Users\your-name`
 >  * enter some value in the cookie field. If the Erlang node is already
 running, then of course the entered value should be identical to the one it
 uses.

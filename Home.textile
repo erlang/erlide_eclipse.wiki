@@ -1,6 +1,8 @@
-#### Welcome to our wiki!
+h4. Welcome to our wiki!
 
-Here you will find the project's documentation. We moved it to this wiki so that it's easier to keep it updated. More, everybody can help us improve it! :-) If you would like to contribute more than small fixes, please consider cloning the wiki repository as described [[here|http://github.com/vladdu/erlide/wiki/_access]] and sending a pull request.
+Here you will find the project's documentation. We moved it to this wiki so that it's easier to keep it updated. Maybe more importantly, everybody can help us improve it! [[/images/icon_smile.gif]] 
+
+If you would like to contribute a larger chunk of work, please consider cloning the wiki repository as described [[here|http://github.com/erlide/erlide/wiki/_access]] and sending a pull request.
 
 In the beginning there will be many changes and updates and not all places where information is missing will be merked as such. Please have patience.
 
@@ -27,8 +29,8 @@ h2. Need help?
 h2. Reference
 
 * [[Concepts]]
-* [[Creating a project|Create project]]
-* [[Importing a project|Import project]]
+* [[Creating a project]]
+* [[Importing a project]]
 * [[Configuring a project]]
 * [[Editor view]]
 * [[Navigator view]]
