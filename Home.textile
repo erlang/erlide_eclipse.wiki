@@ -15,8 +15,8 @@ h2. Getting started
 * [[Updating to the latest version]]
 * [[Configuring]]
 * Tutorials
-    - [[Tutorial 1]]
-    - [[Tutorial 2]]
+- [[Getting started|Tutorial 1]] by Eli Liang
+- [[Hello world|Tutorial 2]] by Alain O'Dea
 * [[Definitions]]
 * [[Recommended reading]]
 
