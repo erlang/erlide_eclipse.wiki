@@ -1,13 +1,36 @@
-h2. Getting Started
+<table>
+<tr>
+<td width="50%">
+h1. Using erlide
+</td>
+<td width="50%">
+h1. Contributing to erlide
+</td>
+</tr>
+<tr valign="top">
+<td width="50%">
+h2. Getting started
 
 * [[Installing]]
+* [[Updating to the latest version]]
+* [[Configuring]]
+* [[Tutorials]]
 * [[Definitions]]
 * [[Recommended reading]]
-* [[Tutorials]]
+
+h2. Help
+
+* [[FAQ]] - check out first if this is a known problem.
+* [[Get support]]
+* Found a bug? [[Write a ticket!|http://www.assembla.com/spaces/erlide/support/tickets]]
+
+</td><td width="50%">
 
 h2. Hacking erlide
 
-So you want to get hacking on erlide. If you know your way around Git, read the following (parts shamelessly adapted from the "erlang/otp":http://wiki.github.com/erlang/otp/ pages):
+So you want to get hacking on erlide. If you know your way around Git, read the following (parts shamelessly adapted from the 
+[[erlang/otp|http://wiki.github.com/erlang/otp/]] pages):
+
 * [[Creating the repository]]
 * [[Release process]]
 * [[Branches]]
@@ -18,11 +41,18 @@ So you want to get hacking on erlide. If you know your way around Git, read the 
 * [[Testing erlide]]
 * [[Creating a release]]
 
+h2. New to Git? 
+
 If you're new with Git, please read also:
+
 * [[Working with Git]]. 
 * [[Contributing a Bug Fix]]
 * [[Working with Branches]]
 * [[Starting a Project Branch]]
 * [[Merging with Git]]
 * [[Contributing via Email]]
+
+</td>
+</tr>
+</table>
 
