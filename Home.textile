@@ -1,4 +1,4 @@
-<table>
+<table cellspacing="5px">
 <tr>
 <td width="50%">
 h1. Using erlide
@@ -29,7 +29,8 @@ h2. Help
 
 h2. Hacking erlide
 
-So you want to get hacking on erlide. If you know your way around Git, read the following (parts shamelessly adapted from the 
+So you want to get hacking on erlide. If you're new with Git, please read [[New to Git]].
+If you know your way around it, read the following (parts shamelessly adapted from the 
 [[erlang/otp|http://wiki.github.com/erlang/otp/]] pages):
 
 * [[Creating the repository]]
@@ -41,17 +42,6 @@ So you want to get hacking on erlide. If you know your way around Git, read the 
 * [[Building and distributing]]
 * [[Testing erlide]]
 * [[Creating a release]]
-
-h2. New to Git? 
-
-If you're new with Git, please read also:
-
-* [[Working with Git]]. 
-* [[Contributing a Bug Fix]]
-* [[Working with Branches]]
-* [[Starting a Project Branch]]
-* [[Merging with Git]]
-* [[Contributing via Email]]
 
 </td>
 </tr>
