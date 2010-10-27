@@ -29,9 +29,7 @@ h2. Help
 
 h2. Hacking erlide
 
-So you want to get hacking on erlide. If you're new with Git, please read [[New to Git]].
-If you know your way around it, read the following (parts shamelessly adapted from the 
-[[erlang/otp|http://wiki.github.com/erlang/otp/]] pages):
+So you want to get hacking on erlide. If you're new to Git, please read [[New to Git]]. If you know your way around it, read the following (parts shamelessly adapted from the [[erlang/otp|http://wiki.github.com/erlang/otp/]] pages):
 
 * [[Creating the repository]]
 * [[Release process]]
