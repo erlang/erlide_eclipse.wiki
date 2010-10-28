@@ -12,9 +12,13 @@ enabled, and be able to refer to them quickly. At the moment, this
 installation must be a full installation (from the source with documentation)
 but at a future time we will support other repository formats (CEAN, Faxien).
 
+### Backend definition
+
+A backend definition is a set of startup parameters for an Erlang node, based on a specific runtime (as above) and identified by a node name. Any other command-line parameter can be specified.
+
 ### Backend
 
-A backend is an Erlang node that has Erlide-specific code loaded and running.
+A backend is an instance of an Erlang node described (possibly started) with the parameters specified by a backend definition. It has erlide-specific code running on it.
 
 There are two kinds of backends: managed and standalone. The Erlang node
 behind a **managed** backend is started and stopped by Erlide. The one behind
@@ -26,20 +30,29 @@ There are several kinds of backends: ide, build and execution. A single Erlang
 node may very well be behind several backends, but only at most one of them
 must be managed.
 
-#### IDE backend
-
-Used by Erlide itself for all IDE related functionality (lexing, parsing, etc)
-
-#### Build backend
-
-Each project references a build backend where the compilation is done. This is
+* IDE backend -- Used by Erlide itself for all IDE related functionality (lexing, parsing, etc)
+* Build backend -- Each project references a build backend where the compilation is done. This is
 also where the OTP documentation is taken from. The backend is specified in
 the project's properties and defaults to the IDE backend.
-
-#### Execution backend
-
-The execution backend is where the code is loaded and run/debugged. It is
+* Execution backend -- The execution backend is where the code is loaded and run/debugged. It is
 specified in an Eclipse run or debug configuration.
+
+- The build and execution project backends must use compatible runtimes. I.e. `version(build) <= version(execution)`.
+- A backend can be shared by multiple projects.
+- A backend can be managed or external.
+    * __managed__: it is started and stopped by the current instance of Erlide. The IDE backend is always managed.
+    * __external__: has a life-cycle independent of this instance of Erlide. It may be available (running) or not. 
+- Availability of external backends will be monitored and functionality will automatically follow the life cycles of the backend.
+- Unavailability of the backend must not affect normal editing or non-erlide operation in Eclipse.
+- Managed backends are started when a project using them is opened (unless they were already running). They keep track of the projects using them and will not shut down until all these projects are closed.
+- The version of the runtime associated with an external backend will be compared to the actual version running on the node and they must match. If not, the backend will remain unavailable.
+
+#### Configuring backends
+
+* Runtime definitions and backend definitions are configured globally inside the workspace. They should be able to export and import. We might consider in the future making the definitions available per Eclipse instance.
+* In most cases, the user should only install runtimes in Eclipse. Some default backends will be created automatically. Advanced users will be able to create additional ones.
+* The `New project` wizard and the project properties will allow to choose/change the backend definitions used by the project.
+* One of the global backend definitions can be chosen to be selected by default in the `New project` wizard.
 
 > **A note about cookies** <a name="cookies">
 > 
