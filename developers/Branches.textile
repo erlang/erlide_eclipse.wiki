@@ -12,15 +12,13 @@ This branch points to the latest stable released version of erlide. It will neve
 
 h2. @next@
 
-This branch points to the next stable release while it is in beta testing. It includes all fixes and new features that we plan to include in the next release. 
-
-@next@ may be rebased if we discover critical issues, but typically it won't be. You may base topic branches on it, but at your own risk. We plan to deliver into master often enough that it won't be a problem to use master as a starting point.
+All new feature branches should be branched from @next@. Usually it points to the commit right after a new release, but it may move forward. 
 
 h2. @pu@ 
 
-This is the current development branch. It includes all fixes and new features that we plan to include in the next beta. 
+This is the current development branch. It includes all fixes and new features that we plan to include in the next release. 
 
-Here we gather all the proposed updates, so that they can be tested and evaluated before they are include in @next@. It will be rebased frequently.
+Here we gather all the proposed updates, so that they can be tested and evaluated before they are include in @next@. It may be rebased, don't base any topic branches on it unless you need fixes/features that aren't present in @next@.
 
 h2. @later@
 
@@ -28,21 +26,9 @@ Some finished features may require other functionality that we don't plan to imp
 
 @later@ will be rebased whenever there is a new release.
 
-h1. Release branches
+h2. @release@
 
-There are also a few branches that will be used to track what is actually released. They are mostly interesting for the Shade project and are useful if there are critical bugfixes that need to be build in released versions, without having to rebase @master@ or @next@.
-
-h2. @shade_prod@
-
-Points to @master@ unless there have been some critical bugfixes deployed in the released stable version.
-
-h2. @shade_beta@
-
-Points to the version released on beta (@next@ at that moment). May diverge from the original position if there are critical bugfixes deployed in the beta.
-
-h2. @shade_alpha@
-
-Points to the contents of what is going to be include in the next beta, until it passes acceptance tests. It is not used outside this time window.
+This is a temporary branch that is used to prepare a release. It is then merged into @master@ and deleted.
 
 h1. Local bugfix branches
 
@@ -50,25 +36,14 @@ These branches are those in your repository where the work is done and where the
 
 Branches that fix a bug that has an issue on the ticket tracker should have a name that starts with that bug's id and an underscore. We would like that the rest of the name describes the issue. This helps a lot with having updated changelogs.
 
-h1. How to start with branches (*important*: these instructions haven't been reviewed yet!!!)
-
-Branch you should start from depends on what you want to do. Generally you will be interested in two branches (this is quick summary, more details you will find on the top of this site):
-* *pu* - contains new features (like tracing for example), fixes, changes in api etc which will be released someday
-* *next* - is created only when we decide to release new stable release. It is created from *pu* so it is a kind of "freezing" erlide's code - no new features will be added and only thing we do in this branch is adapting "frozen" features to new release, some fixes in them etc.
-
-h2. Creating new feature for erlide
+h2. Working on erlide
 
 Creating new feature for erlide usually means that you will spend some time working on it. When your job is done you will have to ask to merge it into erlide's repository. So here is how you should start:
-# Branch from *master* or *pu* (you should branch from *pu* only right after a release is made, i.e. when  there is a merge from *master* to *pu*)
+# Branch from @next@. See above for when it is a good idea to use @pu@ instead.
 # Develop your feature in your own branch
-# Ask you to merge your feature into *pu*
+# Ask us to merge your feature into @pu@
 # Delete your branch when feature is merged
 
-While developing your feature you should keep up-to-date with erlide's code (there maybe some changes which will impact your code or make it very difficult to merge into *pu* when your work is done). To do it you should merge from time to time *next* branch into your branch (or *master* when there is no *next* branch).
+While developing your feature you should keep up-to-date with erlide's code (there maybe some changes which will impact your code or make it very difficult to merge into @pu@ when your work is done). This can be done by merging @master@ or @next@. Please don't merge @pu@ repeatedly, as it may get rebased. Merging @pu@ (ore rebasing on top of it) should be done only when you are done with your feature and want to make sure the merge to upstream will be painless (for which I will be very grateful!).
 
-h2. Helping with erlide development (fixing bugs etc.)
-
-# Branch from pu
-# Do your task
-# Ask you to merge it into *pu*
-# When your fix is merged you can safely delete your branch
+The same workflow applies for bugfixes too.
