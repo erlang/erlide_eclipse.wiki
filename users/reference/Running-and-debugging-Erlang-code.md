@@ -1,4 +1,3 @@
-
 The Eclipse way to specify how to run the code that is being developed is
 called _launch configurations_. Erlide provides support for creating and
 executing Erlang-specific launch configurations. These configurations can be
@@ -8,7 +7,7 @@ specific options).
 
 The main tab lets you select the projects whose code will be loaded and
 executed. There is also provision for defining one's own initialization by
-providing a function and arguments to be called.
+providing a function and arguments to be called. Please note that this function is meant for system initialization and works just like sending ```-s mod fun arg``` on the command line and that io:format calls from it will not get displayed in the console. The latter is because we start a remote shell, different from the "normal" shell associated with stdout.
 
 [[/images/debug_main.png|frame]]
 
