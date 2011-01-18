@@ -10,9 +10,9 @@ In the beginning there will be many changes and updates and not all places where
 <tr valign="top">
 <td width="50%">
 
-h2. Using erlide
+h3. Using erlide
 
-h3. Getting started
+h4. Getting started
 
 * [[Install and update]]
 * [[Configuration]]
@@ -21,12 +21,12 @@ h3. Getting started
 - [[Hello world|Tutorial Hello World]] by Alain O'Dea
 * [[Features]]
 
-h3. Need help?
+h4. Need help?
 
 * [[FAQ]] - check this out first.
 * Found a bug? [[Write a support ticket!|http://www.assembla.com/spaces/erlide/support/tickets]] Please attach (or email) logs retrieved with @Window -> Preferences -> Erlang -> Report problem@.
 
-h3. Reference
+h4. Reference
 
 * [[Concepts]]
 * [[Creating a project]]
@@ -39,15 +39,14 @@ h3. Reference
 
 </td><td width="50%">
 
-h2. Contributing to erlide
+h3. Contributing to erlide
 
-h3. Setting up the environment
+h4. Setting up the environment
 
 * [[Tools and requirements]]
 * [[Accessing the code]]
 
-h3. Hacking erlide
-
+h4. Hacking erlide
 
 So you want to get hacking on erlide. If you're new to Git, please read [[New to Git]]. If you know your way around it, read the following (parts shamelessly adapted from the [[erlang/otp|http://wiki.github.com/erlang/otp/]] pages):
 
@@ -56,7 +55,7 @@ So you want to get hacking on erlide. If you're new to Git, please read [[New to
 * [[Git Tools and Hacks]]
 * [[Testing erlide]]
 
-h3. Project management
+h4. Project management
 
 * [[Building and distributing]]
 * [[Creating a release]]
