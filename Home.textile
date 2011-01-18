@@ -6,9 +6,9 @@ If you would like to contribute a larger chunk of work, please consider cloning 
 
 In the beginning there will be many changes and updates and not all places where information is missing will be merked as such. Please have patience.
 
-<table style="border:0;">
+<table>
 <tr valign="top">
-<td width="50%" style="font-size:inherited;">
+<td width="50%">
 
 h3. Using erlide
 
