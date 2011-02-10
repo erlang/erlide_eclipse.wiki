@@ -64,5 +64,5 @@ TBD
 
 h3. Architecture and design
 
-* [[Proposal for project structure]]
+* [[Modelling structure, proposal 1]]
 
