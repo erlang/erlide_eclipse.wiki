@@ -22,7 +22,7 @@ You must have an Erlang runtime called "R13B" configured on "Window->Erlang->Ins
 
 h3. Automatic builds 
 
-We have a "Hudson":http://hudson.dev.java.net server set up to do automatic builds, at @http://ci.erlide.org@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
+We have a "Jenkins":http://jenkins-ci.org server set up to do automatic builds, at @http://ci.erlide.org@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
 
 h3. Dependent projects
 
