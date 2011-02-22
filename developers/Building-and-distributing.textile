@@ -12,7 +12,9 @@ There are three update sites:
 
 h2. Building Erlide
 
-Building is done using "Buckminster":http://eclipse.org/buckminster. Building with Buckminster has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project. Using regular PDE builds requires custom Ant callbacks in order to call anything else than the Java compiler.
+Building is done using "Buckminster":http://eclipse.org/buckminster. Building with Buckminster has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project. Using regular PDE builds requires custom Ant callbacks in order to call anything else than the Java compiler, but we don't provide these anymore as they are difficult to maintain.
+
+You must install Buckminster and "SWTBot":http://www.eclipse.org/swtbot/downloads.php in your workspace and in the target workspace (if not the same). 
 
 For headless builds, the @org.erlide.site@ project contains all the necessary scripts and more detailed information.
 
