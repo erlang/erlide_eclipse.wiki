@@ -1,0 +1,4 @@
+* **Does your machine's name contain non-ASCII characters?**
+  Then Java and Erlang will not think it's the same name and confusion will result. Please rename to all-ASCII or use an alternative name (in your @hosts@ file).
+
+* ...
