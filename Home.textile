@@ -10,12 +10,13 @@ h2. Using erlide
 
 h3. Getting started
 
+* [[Features]]
 * [[Install and update]]
 * [[Configuration]]
 * Tutorials
 - [[Quick start|Tutorial Quick Start]] by Eli Liang
 - [[Hello world|Tutorial Hello World]] by Alain O'Dea
-* [[Features]]
+* [[Troubleshooting]] 
 
 h3. Need help?
 
