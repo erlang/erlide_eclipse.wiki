@@ -12,7 +12,7 @@ to have some means to call Cover.
 On the other hand, some users may want to install ErlIDE with eunit but without
 cover feature, thus there should be no hard dependency between eunit and cover.
 
-To solve this small plug-in org.erlide.cover.interfaces was created.
+To solve this small plug-in org.erlide.cover.api was created.
 It is a part of basic ErlIDE feature and provides the means of checking
 if Cover feature is installed and calling its services. If cover feature
 is not installed, then UnsupportedOperationException is thrown.
