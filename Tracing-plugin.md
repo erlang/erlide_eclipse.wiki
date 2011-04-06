@@ -32,6 +32,12 @@ Same action is performed when reading trace results from file.
 It is possible to connect to multiple nodes in the same time (also nodes started outside erlide) to trace them. However, before starting tracing you should set properly value of _Net Ticktime_ and _cookies_.
 
 _Net Ticktime_
-> It is very important that all nodes (traced nodes and tracing one) have set the same value of _Net Ticktime_ because this value is used for detecting nodes that are not responding.
-> Once every `TickTime /4` seconds all connected nodes are "ticked". Time in which not responding node is detected is `0.75 * TickTime < T < 1.25 * TickTime` .
-> _Net Ticktime_ is set using `net_kernel:set_net_ticktime/1` function. It's value can be specified in preferences window. 
+
+It is very important that all nodes (traced nodes and tracing one) have set the same value of _Net Ticktime_ because this value is used for detecting nodes that are not responding.
+Once every `TickTime /4` seconds all connected nodes are "ticked". Time in which not responding node is detected is `0.75 * TickTime < T < 1.25 * TickTime` .
+_Net Ticktime_ is set using `net_kernel:set_net_ticktime/1` function. It's value can be specified in preferences window.
+
+_Cookies_
+
+Every two Erlang nodes communicating with each other should have set the same magic cookie . When you start Erlang node from console you can specify cookie's value using `-setcookie Cookie` or later calling `erlang:set_cookie(node(), Cookie)` .
+Each cookie specified in nodes tab is set using `erlang:set_cookie(Node, Cookie)`.
