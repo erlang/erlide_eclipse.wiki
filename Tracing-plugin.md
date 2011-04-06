@@ -27,3 +27,11 @@ Traced nodes are treated as "diskless nodes", i.e. all data from them is directl
 
 When tracing is finished application reads all data from this directory using special data handler provided to `ttbe:format/2` function which, instead of formatting data, sends it directly to trace plugin which interprets it.
 Same action is performed when reading trace results from file.
+
+### Connection
+It is possible to connect to multiple nodes in the same time (also nodes started outside erlide) to trace them. However, before starting tracing you should set properly value of _Net Ticktime_ and _cookies_.
+
+_Net Ticktime_
+> It is very important that all nodes (traced nodes and tracing one) have set the same value of _Net Ticktime_ because this value is used for detecting nodes that are not responding.
+> Once every `TickTime /4` seconds all connected nodes are "ticked". Time in which not responding node is detected is `0.75 * TickTime < T < 1.25 * TickTime` .
+> _Net Ticktime_ is set using `net_kernel:set_net_ticktime/1` function. It's value can be specified in preferences window. 
