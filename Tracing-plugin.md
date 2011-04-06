@@ -43,7 +43,7 @@ Every two Erlang nodes communicating with each other should have set the same ma
 Each cookie specified in nodes tab is set using `erlang:set_cookie(Node, Cookie)`.
 
 ## Implementation details
-If you want to understand source code of this plugin this [[site|tracing_plugin_implementation]] might be very useful.
+If you want to understand source code of this plugin this [[site|tracing-plugin-implementation]] might be very useful.
 
 ## Examples
 [[Here|Tracing-plugin-example]] you can find example how to use this plugin.
