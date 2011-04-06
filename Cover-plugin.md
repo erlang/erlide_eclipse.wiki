@@ -12,10 +12,13 @@ Cover plugin is an integration of Erlang cover tool with ErlIde. To learn more a
 
 Cover plugin is ment to be integrated with any testing Plugin (EUnit, Common Test, QuickCheck) through Cover API plugin (for details see: [[https://github.com/esl/erlide/wiki/Cover-notes]])
 
-## Installation Guide
+## Implementation details
 
+If you want to understand the source code go [[here|Cover-plugin-implementation]]
 
-## User Guide
+## Examples
+
+You can find examples how to use this plugin [[here|Cover-plugin-example]]
 
 
 
