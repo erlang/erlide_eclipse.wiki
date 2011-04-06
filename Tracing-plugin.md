@@ -41,3 +41,9 @@ _Cookies_
 
 Every two Erlang nodes communicating with each other should have set the same magic cookie . When you start Erlang node from console you can specify cookie's value using `-setcookie Cookie` or later calling `erlang:set_cookie(node(), Cookie)` .
 Each cookie specified in nodes tab is set using `erlang:set_cookie(Node, Cookie)`.
+
+## Implementation details
+If you want to understand source code of this plugin this [[site|tracing_plugin_implementation]] might be very useful.
+
+## Examples
+[[Here|tracing_plugin_example]] you can find example how to use this plugin.
