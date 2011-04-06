@@ -38,3 +38,21 @@ You can find good example of creating tree viewer here:
 
 * [[http://www.eclipse.org/articles/Article-TreeViewer/TreeViewerArticle.htm]]
 * [[http://www.eclipse.org/articles/Article-Table-viewer/table_viewer.html]]
+
+### Model
+
+In tracing plugin there is an _org.erlide.tracing.core.mvc.model.treenodes.ITreeNode_ interface which should be implemented by class that represents concrete tree node. Following class diagram shows those classes:
+[[images/tracing/architecture-treenodes.png]]
+
+Most of the nodes in _Erlang tracing tree viewer_ view are represented by _TreeNode_ class. However nodes representing functions and modules are represented by _FunctionNode_ and _ModuleNode_ classes. It is because when user double-clicks on them some action should be invoked (classes are used to distinguish type of node that was selected).
+In _Erlang trace browser_ view are nodes are instances of _TracingResultsNode_ because they contain some additional information, such as path, dates and number of events.
+Data for each tree viewer is stored in different list. You can obtain those list from _org.erlide.tracing.core.mvc.model.TraceCollections_ using static methods:
+
+* `getFilesList()` - data displayed in _Erlang trace browser_ (all tracing results loaded into Eclipse)
+* `getTracesList()` - data displayed in _Erlang tracing tree viewer_ (content of selected tracing result)
+
+### View
+_TreeContentProvider_ and _TreeLabelProvider_ provide data to be displayed.
+
+### Controller
+All listeners assigned to tree viewer act as controllers.
