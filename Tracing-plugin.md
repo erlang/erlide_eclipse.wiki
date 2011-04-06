@@ -46,4 +46,4 @@ Each cookie specified in nodes tab is set using `erlang:set_cookie(Node, Cookie)
 If you want to understand source code of this plugin this [[site|tracing_plugin_implementation]] might be very useful.
 
 ## Examples
-[[Here|Tracing_plugin_example]] you can find example how to use this plugin.
+[[Here|Tracing-plugin-example]] you can find example how to use this plugin.
