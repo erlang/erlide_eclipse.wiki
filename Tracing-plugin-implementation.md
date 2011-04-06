@@ -28,7 +28,7 @@ Such design makes it easy to add a new view (in future there should be added vie
 
 ## Tree viewer
 
-_Erlang trace browser_ and _Erlang tracing tree viewer_ views use _JFace TreeViewer_ to display data. _TreeViewer_ provides mvc architecture to raw SWT Tree class. To create a tree view you need:
+_Erlang trace browser_ and _Erlang tracing tree viewer_ views use _JFace TreeViewer_ to display data. _TreeViewer_ provides mvc architecture to raw _SWT_ _Tree_ class. To create a tree view you need:
 
 1. Create it, e.g.: `new TreeViewer(container, SWT.SINGLE);`
 2. Assign content provider using `setContentProvider()` method (Content provider is a class that provides data to be displayed).
@@ -56,3 +56,65 @@ _TreeContentProvider_ and _TreeLabelProvider_ provide data to be displayed.
 
 ### Controller
 All listeners assigned to tree viewer act as controllers.
+
+## Table viewer
+_TableViewer_ is a _JFace_ class that provides mvc architecture to raw _SWT_ _Table_ class. It works very similar to TreeViewer, i.e. you also have to provide label and content providers. Only difference is that some fields can be edited. In such situation you have to provide two extra classes:
+
+* _CellEditor_ for each column - it allows you to modify cell's value
+* _Implementation_ of _ICellModifier_ - it acts as controller for cell's editor: reads cell's value from model when you activate editor and saves data when you finish editing
+
+## Displaying busy dialogs
+
+To show busy dialog you can use following code (from [[wikipedia|http://wiki.eclipse.org/FAQ_How_do_I_switch_from_using_a_Progress_dialog_to_the_Progress_view%3F]]):
+
+```
+   IRunnableWithProgress op = new IRunnableWithProgress() {
+      public void run(IProgressMonitor monitor) {
+         runDecathlon(monitor);
+      }
+   };
+   IWorkbench wb = PlatformUI.getWorkbench();
+   IWorkbenchWindow win = wb.getActiveWorkbenchWindow();
+   Shell shell = win != null ? win.getShell() : null;
+   new ProgressMonitorDialog(shell).run(true, true, op);
+```
+
+In this way job is executed in new thread while execution of UI thread pauses until run method is finished (i.e. work is done). However, in tracing feature sometimes we need to show busy dialog when calling one method and hide it when another method is called. It is because of design which uses observer pattern: one view invokes an action and when this action is finished its "notify" method is invoked to signal that action is done. Consider loading files:
+
+1. In _Erlang trace browser_ view user opens dialog, selects folder with tracing results and clicks ok.
+2. Browser view displays busy dialog which should be visible until loading is finished. It is to prevent user from performing other operations.
+3. _TraceBackend_ creates listener which will receive all data from tracing node (one on which ttb runs) and tells ttb to start reading files
+4. After reading is finished _TraceBackend_ notifies all listeners (in this case views) that it is done by calling `finishLoadingFile` method so each view can refresh itself if it is needed. In case of browser view it should hide busy dialog.
+
+Similar use case is when stopping tracing.
+
+To provide this functionality _org.erlide.tracing.core.ui.dialogs.RunnableWithProgress_ abstract class was implemented. All work (e.g. initialize loading file) you implement in abstract method `doAction()` of extending class. Then you pass instance of this class to `ProgressMonitorDialog.run()` method and after it you put code which has to be executed when busy dialog is hidden. In method which will be called when job is done you have to call `RunnableWithProgress.finish()`. Here is an example:
+
+```
+    //create variable that represents task    
+    private RunnableWithProgress task;
+
+    //................
+
+            public void widgetSelected(SelectionEvent e) {
+                task = new RunnableWithProgress("Loading trace results...") {
+                    @Override
+                    public void doAction() {
+                        //initialize loading
+                    }
+                };
+                //show busy dialog
+                Shell shell = PlatformUI.getWorkbench().getActiveWorkbenchWindow().getShell();
+                new ProgressMonitorDialog(shell).run(true, false, task);
+                //execute when dialog is hidden:
+                doAfterLoadingTraces();
+            }
+
+    //................
+
+    //called to notify that loading is finished
+    public void notify() {
+        if (task != null)
+            task.finish();
+    }
+```
