@@ -10,3 +10,31 @@ Tracing functionality consists of following projects:
 * _org.erlide.tracing.help_ - plugin that provides help pages for this feature (it contributes to Eclipse's help system)
 * _org.erlide.tracing.site_ - project that is used for creating update site content
 * _org.erlide.tracing.ttbe_ - plugin that contains ttbe code (extended version of ttb that is not included in OTP yet)
+
+## Feature architecture
+
+This feature provides three new views:
+
+* _Erlang tracing control panel_ - UI for ttb, using it user can select processes and nodes that should be traced, set flags, create trace patterns,
+* _Erlang trace browser_ - displays tracing results, using it user can load tracing results from disk
+* _Erlang tracing tree viewer_ - displays all events from selected trace in trace browser
+
+Those views are grouped under a new perspective called _Erlang Tracing_.
+To provide communication between all views an Observer pattern was used. Each view is represented by class that implements _org.erlide.tracing.core.ITraceNodeObserver_. This interface must be implemented by every class that want be notified by _org.erlide.tracing.core.TraceBackend_ whenever some event occurs. _org.erlide.tracing.core.TraceBackend_ is a singleton class that is responsible for creating tracing node and running tracing tool (ttb) on it. When a view is created it registers itself in _org.erlide.tracing.core.TraceBackend_ as an listener.
+Following diagram shows relations between those classes:
+[[images/tracing/architecture-listeners.png]]
+
+Such design makes it easy to add a new view (in future there should be added view that represents trace events in a form of sequence diagram). Every view performs action on _org.erlide.tracing.core.TraceBackend_ (e.g. starting/stopping tracing) and this class after performing action, notifies all views (listeners) so they can update themselves.
+
+## Tree viewer
+
+_Erlang trace browser_ and _Erlang tracing tree viewer_ views use _JFace TreeViewer_ to display data. _TreeViewer_ provides mvc architecture to raw SWT Tree class. To create a tree view you need:
+
+1. Create it, e.g.: `new TreeViewer(container, SWT.SINGLE);`
+2. Assign content provider using `setContentProvider()` method (Content provider is a class that provides data to be displayed).
+3. Assign label provider using `setLabelProvider()` method (Label provider is a class that tells tree viewer how to display each element).
+
+You can find good example of creating tree viewer here:
+
+* [[http://www.eclipse.org/articles/Article-TreeViewer/TreeViewerArticle.htm]]
+* [[http://www.eclipse.org/articles/Article-Table-viewer/table_viewer.html]]
