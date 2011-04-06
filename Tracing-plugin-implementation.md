@@ -118,3 +118,43 @@ To provide this functionality _org.erlide.tracing.core.ui.dialogs.RunnableWithPr
             task.finish();
     }
 ```
+
+## Actions
+
+This section describes main use cases.
+
+### Starting tracing
+
+[[images/tracing/sequenceDiagram-startTracing.png]]
+
+### Stop tracing
+
+[[images/tracing/sequenceDiagram-stopTracing.png]]
+
+### Loading tracing results
+
+[[images/tracing/sequenceDiagram-loadFiles.png]]
+
+### Activating tracing result to display in tree viewer
+
+[[images/tracing/sequenceDiagram-selectResults.png]]
+
+### Loading data from files to display in tree viewer
+
+[[images/tracing/sequenceDiagram-loadResults.png]]
+
+## UML diagrams
+
+All UML diagrams were created using _Eclipse UMLet plugin_. Sources of diagrams are available in _doc/uml_ directory of _org.erlide.tracing.core_ project.
+
+## Useful links
+
+* Ttb documentation: [[http://www.erlang.org/doc/man/ttb.html, http://www.erlang.org/doc/apps/observer/ttb_ug.html]]
+* Dbg: [[http://www.erlang.org/doc/man/dbg.html]]
+* Match specs: [[http://www.erlang.org/doc/apps/erts/match_spec.html]]
+* Eclipse Helios SDK: [[http://help.eclipse.org/helios/index.jsp]]
+* Eclipse plugin development (tutorial): [[http://www.eclipsepluginsite.com]]
+* JFace TableViewer: [[http://www.eclipse.org/articles/Article-Table-viewer/table_viewer.html]], [[http://www.eclipse.org/articles/Article-TreeViewer/TreeViewerArticle.htm]], [[http://www.eclipse.org/articles/Article-SWT-Virtual/Virtual-in-SWT.html]]
+* Error handling in Eclipse: [[http://rtsys.informatik.uni-kiel.de/trac/kieler/wiki/Help/EclipseCookbook/ErrorHandling]]
+* Displaying progress in Eclipse: [[http://wiki.eclipse.org/FAQ_Why_should_I_use_the_new_progress_service%3F]], [[http://wiki.eclipse.org/FAQ_How_do_I_switch_from_using_a_Progress_dialog_to_the_Progress_view%3F]]
+* Version numbering for Eclipse plugins: [[http://wiki.eclipse.org/index.php/Version_Numbering]]
