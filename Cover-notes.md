@@ -21,7 +21,7 @@ when user wants to use it.
 Other org.erlide.cover.* plug-ins are part of org.erlide.cover feature
 and are thus optional to install.
 
-When author of testing plug-in wants to use Cover plug-in
+When author of testing plug-in wants to use Cover plug-in,
 they need to:
 
 *   call `org.erlide.cover.api.CoverageAnalysis.isAvailable` method - 
