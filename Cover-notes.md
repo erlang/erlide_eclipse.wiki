@@ -23,7 +23,7 @@ and are thus optional to install.
 
 When author of testing plug-in wants to use Cover plug-in,
 only thing they need to do is to reimplement `run` method 
-of a class extending AbstractCoverRunner, and call static methods of 
+of a class extending org.erlide.cover.api.AbstractCoverRunner, and call static methods of 
 org.erlide.cover.api.CoverageAnalysis class
 
 *    `isAvailable` - to check if Cover feature is installed
@@ -37,4 +37,4 @@ org.erlide.cover.api.CoverageAnalysis class
 *    `getBackend` - to start Cover plugin's backend and run coverage 
      analysis in Cover plugin's environment
 
-[1] - one can use erlide.cover.api.Configuration class
+[1] - one can use org.erlide.cover.api.Configuration class
