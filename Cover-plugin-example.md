@@ -29,4 +29,4 @@ HTML reports for modules are the same that are generated originally by cover too
 
 [[images/cover/htmlReport2.png]]
 
-If you like to save your results and restored it later you can do it as well. 
+If you like to save your results and restore it later you can do it as well. 
