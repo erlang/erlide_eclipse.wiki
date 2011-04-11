@@ -66,4 +66,3 @@ TBD
 h3. Architecture and design
 
 * [[Modelling structure, proposal 1]]
-* [[Cover notes]]

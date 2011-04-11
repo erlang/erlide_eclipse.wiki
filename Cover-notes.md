@@ -22,16 +22,21 @@ Other org.erlide.cover.* plug-ins are part of org.erlide.cover feature
 and are thus optional to install.
 
 When author of testing plug-in wants to use Cover plug-in,
-only thing they need to do is to call static methods of
-org.erlide.cover.api.CoverageAnalysis class
+they need to:
 
-*    `isAvailable` - to check if Cover feature is installed
-*    `prepareAnalysis` - before tests. This method recompiles
+*   call `org.erlide.cover.api.CoverageAnalysis.isAvailable` method - 
+to check if Cover feature is installed
+*   get Cover plug-in's backend ( `org.erlide.cover.api.CoverageAnalysis.getBackend`)
+*    extend org.erlide.cover.api.AbstractCoverRunner class reimplementing `run` method, and call static methods of org.erlide.cover.api.CoverageAnalysis class   
+     
+     *    `prepareAnalysis` - before tests. This method recompiles
      test code with coverage support and starts cover node.
      It takes `IConfiguration` instance which specifies which
      module are installed[1] and optional list of additional
      nodes that need to take part in coverage analysis
-*    `performAnalysis` - to be run after tests. It does
-     the coverage analysis and updates the UI. Takes no arguments.
+      *    `performAnalysis` - to be run after tests. It does
+     the coverage analysis and updates the UI. Takes no arguments. 
 
-[1] - one can use erlide.cover.api.Configuration class
+*    call `runCoverageAnalisys` method of Cover plug-in's backend
+
+[1] - one can use org.erlide.cover.api.Configuration class
