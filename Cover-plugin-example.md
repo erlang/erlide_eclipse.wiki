@@ -11,7 +11,7 @@ There are two options: you can measure code coverage for a **whole project** or 
 *  analysed modules are in source folders
 *  tests are in **'test'** folder or in **'source_folder/test'** (where source_folder is any folder considered as source folder). 
 
-_Remember, when placing tests in differet place, your tests may not be found_
+_Remember, when placing tests in different place, your tests may not be found_
 
 [[images/cover/launch.png]]
 
