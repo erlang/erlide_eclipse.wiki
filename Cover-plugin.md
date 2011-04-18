@@ -1,6 +1,6 @@
 # Cover Plugin
 
-Cover plugin is an integration of Erlang cover tool with ErlIde. It provides a friendly graphical user interface that helps configuring and viewing coverage analisys for your project. That is how it simplifies a process of testing Erlang projects developed with ErlIde.
+Cover plugin is an integration of Erlang cover tool with ErlIde. It provides a friendly graphical user interface that helps configuring and viewing coverage analysis for your project. That is how it simplifies a process of testing Erlang projects developed with ErlIde.
 
 To learn more about cover click the following link [[http://www.erlang.org/doc/apps/tools/cover_chapter.html]]. Cover reference manual can be found here [[http://www.erlang.org/doc/man/cover.html]].
 
@@ -12,7 +12,7 @@ To learn more about cover click the following link [[http://www.erlang.org/doc/a
 *  Browsing coverage marking for specified modules or functions
 *  Opening items from statistics view
 
-Cover plugin is ment to be integrated with any testing Plugin (EUnit, Common Test, QuickCheck) through Cover API plugin (for details see: [[https://github.com/esl/erlide/wiki/Cover-notes]])
+Cover plugin is meant to be integrated with any testing Plugin (EUnit, Common Test, QuickCheck) through Cover API plugin (for details see: [[https://github.com/esl/erlide/wiki/Cover-notes]])
 
 ## Implementation details
 
