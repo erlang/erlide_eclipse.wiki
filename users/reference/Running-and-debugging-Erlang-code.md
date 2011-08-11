@@ -15,6 +15,8 @@ The runtimes tab lets you define the runtime that will be used and the node's
 name and cookie. The cookie is optional, defaulting to the user's default
 cookie.
 
+An important note is that if you use long names and a node that is started externally, then the name in the dialog should not include the host name. This implies we can't connect to remote nodes on other machines, it is a known problem ([ticket](https://www.assembla.com/spaces/erlide/tickets/882-can-t-run-debug-on-external-nodes-on-remote-machines)).
+
 [[/images/debug_runtimes.png|frame]]
 
 For a debug launch config, the debug tab contains the related options. The one
