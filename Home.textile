@@ -17,6 +17,9 @@ h3. Getting started
 - [[Quick start|Tutorial Quick Start]] by Eli Liang
 - [[Hello world|Tutorial Hello World]] by Alain O'Dea
 * [[Troubleshooting]] 
+* Plugins
+- [[Tracing plugin]]
+- [[Cover Plugin]]
 
 h3. Need help?
 
