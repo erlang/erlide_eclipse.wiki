@@ -5,6 +5,8 @@ Here you will see example how to quickly setup tracing.
 Using _Nodes_ tab specify which nodes you want to trace. If you have already started node from erlide simply click Add existing nodes to add this node and enable it checking checkbox in _Enabled_ column.
 [[images/tracing/nodeSelection.png]]
 
+If you want to connect to an external node, start it with a long name and in the view use the full name, just like it is shown in the node's shell prompt.
+
 **2. Set process flags**
 
 In _Processes_ tab set which process should be traced (you can leave "all") and set flags. To trace function calls set "call" flag.
