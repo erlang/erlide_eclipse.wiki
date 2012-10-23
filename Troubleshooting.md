@@ -13,4 +13,6 @@ Some frequent reasons:
 * _You run OSX with default hostname, which is `foo.local`_. Erlang strips ".local" and Java doesn't find any host named "foo"
 * _Erlang concatenates your machine's name and the network's domain, but the resulting name doesn't exist_. Neither DNS nor /etc/hosts can resolve that name. This is kind of weird because two Erlang nodes can connect, but Java nodes can't see them.
 
-### <a id="fix"></a>What to do ablest solution is to check the hostname that Erlang assigns to nodes (start `erl -name foo` to see it, or check the Window&rarr; Preferences&rarr; Erlang&rarr; Troubleshooting page) and add it to your /etc/hosts file (or similar) for the right IP address. If you want to debug distributed nodes on several machines, you must not use `127.0.0.1` for this, but the real address on the current network.
+### <a id="fix"></a>What to do about it
+
+The simplest solution is to check the hostname that Erlang assigns to nodes (start `erl -name foo` to see it, or check the Window&rarr; Preferences&rarr; Erlang&rarr; Troubleshooting page) and add it to your /etc/hosts file (or similar) for the right IP address. If you want to debug distributed nodes on several machines, you must not use `127.0.0.1` for this, but the real address on the current network.
