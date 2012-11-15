@@ -15,4 +15,4 @@ Some frequent reasons:
 
 ### <a id="fix"></a>What to do about it
 
-The simplest solution is to check the hostname that Erlang assigns to nodes (start `erl -name foo` to see it, or check the Window&rarr; Preferences&rarr; Erlang&rarr; Troubleshooting page) and add it to your /etc/hosts file (or similar) for the right IP address. If you want to debug distributed nodes on several machines, you must not use `127.0.0.1` for this, but the real address on the current network.
+The simplest solution is to check the hostname that Erlang assigns to nodes (start `erl -name foo` to see it, or check the Window&rarr; Preferences&rarr; Erlang&rarr; Network page) and add it to your /etc/hosts file (or similar) for the right IP address. If you want to debug distributed nodes on several machines, you must not use `127.0.0.1` for this, but the real address on the current network.
