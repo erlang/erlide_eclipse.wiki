@@ -11,7 +11,7 @@ The root cause is that the network settings for your machine might not allow Erl
 Some frequent reasons:
 * _Your machine's name contain non-ASCII characters_. Please rename it.
 * _You run OSX with default hostname, which is `foo.local`_. Erlang strips ".local" and Java doesn't find any host named "foo"
-* _Erlang concatenates your machine's name and the network's domain, but the resulting name doesn't exist_. Neither DNS nor /etc/hosts can resolve that name. This is kind of weird because two Erlang nodes can connect, but Java nodes can't see them.
+* _For some reason, the host name used by Erlang is not recognized by the OS_. Neither DNS nor /etc/hosts can resolve that name. This is kind of weird because two Erlang nodes can connect, but Java nodes can't see them. This can be tested by running `ping foo` where `foo` is the hostname that Erlang uses: if ping works, then it's our bug, please report it; if not see below.
 
 ### <a id="fix"></a>What to do about it
 
