@@ -1,4 +1,4 @@
-Here we will put information about how to create a repository.
+Well, if you made it to this wiki, you probably know how to fork the code repository and clone it to your PC.
 
 # Working on the core erlide 
 
