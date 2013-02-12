@@ -10,11 +10,13 @@ The "core erlide" is the basic erlide functionality. There are two eclipse featu
 
 The projects are split in two categories: some should be independent of Eclipse (util, runtime, model) and the others are not (util_eclipse, backend, core, ui). Currently, the `model` project has Eclipse dependencies, but these will be moved to `core`.
 
+Without Eclipse dependencies:
 * org.erlide.libs: common third-party libraries with no relation to erlide
 * org.erlide.util: common utilities
 * org.erlide.runtime: support for starting, connecting to and calling code from Erlang runtimes
 * org.erlide.model: ...
 
+With Eclipse dependencies:
 * org.erlide.util_eclipse: ...
 * org.erlide.backend: configure and launch Erlang runtimes 
 * org.erlide.core: ... 
