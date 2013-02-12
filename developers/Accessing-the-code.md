@@ -13,12 +13,12 @@ The projects are split in two categories: some should be independent of Eclipse 
 * org.erlide.libs: common third-party libraries with no relation to erlide
 * org.erlide.util: common utilities
 * org.erlide.runtime: support for starting, connecting to and calling code from Erlang runtimes
-* org.erlide.model:
+* org.erlide.model: ...
 
-* org.erlide.util_eclipse:
+* org.erlide.util_eclipse: ...
 * org.erlide.backend: configure and launch Erlang runtimes 
-* org.erlide.core:
-* org.erlide.ui:
+* org.erlide.core: ... 
+* org.erlide.ui: ...
 
 **More info to be added**
 
