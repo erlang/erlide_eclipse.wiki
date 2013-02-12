@@ -1,10 +1,26 @@
-h1. Prerequisites
+## Prerequisites
 
 * Subscribe to the erlide-devel mailing list. This way all questions and answers are searchable by future contributors. You can subscribe at [[http://lists.sourceforge.net/lists/listinfo/erlide-devel]]. The list is not very active currently, because we're just two people and it's faster to chat or email directly. When there will be more active people, we will start using the list, of course. Send a "hello" message so that we know you're there :-)
+* The recommended issue manager is at https://www.assembla.com/spaces/erlide/tickets.
+
+## Tools
+
 * Download and install Eclipse 3.6, which will serve as a target for development. 
 * You can use Eclipse 3.6 for development too, but the newer Java tools are much better. I use 3.8 because there were some problems with 4.2, but will probably start trying 4.3 since from M5 the releases tend to be quite stable.
-* In your development Eclipse, install a Java 1.6+ JDK and the EGit and Erlide plugins.
+* In your development Eclipse, install a Java 1.6 JDK and the _EGit_ and _Erlide_ plugins.
 * Other recommended plugins: AnyEdit.
+* A note about using more recent versions of Java/Eclipse/Erlang: they should work, but if the target is not 1.6/3.6/R14B, then you might use things that are not available in the base configuration or have changed since and then there will be errors (at compile-time or run-time).
 
+## Setup
 
-...more to come...
+* Start Eclipse and 
+  * configure the Plugin development environment by setting the target environment to the 3.6 installation 
+  * configure Erlide with a runtime (have a R14 one, but it doesn't need to be the default one)
+  * restart
+* In your Eclipse workspace, import all projects from the erlide repository, even the optional ones (wrangler, cover, tracing). This will let you know if you happen to change something that affects them.
+* Close the wrangler.refactoring.codeinspection plugin, it only compiles on the build server. (Alternatively, leave it open and live with a couple of compilation errors).
+* Configure some settings by importing the preferences from `meta/config`, this will help to keep a consistent view of the code. 
+
+* The projects should build without errors.
+
+* The "Run" button's (green with white arrow) popdown menu should contain a few entries: some junit_* ones that run the unit tests for the respective project and "Erlide_tests" that launches a new Eclipse instance that uses the local erlide code (including any changes you made). You can import in there all projects from `org.erlide.ui.tests/projects`
