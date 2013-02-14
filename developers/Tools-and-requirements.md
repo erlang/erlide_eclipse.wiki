@@ -1,7 +1,7 @@
 ## Prerequisites
 
 * Subscribe to the erlide-devel mailing list. This way all questions and answers are searchable by future contributors. You can subscribe at [[http://lists.sourceforge.net/lists/listinfo/erlide-devel]]. The list is not very active currently, because we're just two people and it's faster to chat or email directly. When there will be more active people, we will start using the list, of course. Send a "hello" message so that we know you're there :-)
-* The recommended issue manager is at https://www.assembla.com/spaces/erlide/tickets.
+* The issue manager is at https://www.assembla.com/spaces/erlide/tickets.
 * It would be highly recommended to have some background with Java and Eclipse development, the learning curve can be quite steep. You probably won't start by implementing a new plug-in from scratch, but it helps to know how things are working and where to look. Some suggestions for tutorials/documentation/books:
   * the eclipse documentation, of course
   * http://www.vogella.com/articles/EclipsePlugIn/article.html
