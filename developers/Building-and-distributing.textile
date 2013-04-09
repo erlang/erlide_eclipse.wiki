@@ -22,6 +22,12 @@ For building from inside Eclipse, right-click on @org.erlide.site@ and choose Bu
 
 You must have an Erlang runtime called "R13B" configured on "Window->Erlang->Installed runtimes". If not, you will encounter "inconsistent project IDE backend is not created - check configuration!". If you have added the runtime after you have seen the error you must do a @buckmister.clean@
 
+h3. Build target
+
+* Eclipse SDK
+* Graphviz support from jar:http://repository-textuml.forge.cloudbees.com/snapshot/com/abstratt/mdd/com.abstratt.mdd.oss.repository/1.0/com.abstratt.mdd.oss.repository-1.0.zip!/
+* EMF + Xtend (optional for now)
+
 h3. Automatic builds 
 
 We have a "Jenkins":http://jenkins-ci.org server set up to do automatic builds, at @http://ci.erlide.org@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
@@ -31,4 +37,3 @@ h3. Dependent projects
 Projects that depend on erlide can be built any way they like, but there are some things that might be useful to know: 
 
 * if the project contains Erlang code, it needs to be built either with custom Ant callbacks, or with Buckminster. Otherwise the compiled Erlang code is not rebuilt and older versions may be included in the result.
-
