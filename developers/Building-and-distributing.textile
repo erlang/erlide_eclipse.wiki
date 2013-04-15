@@ -25,7 +25,7 @@ You must have an Erlang runtime called "R13B" configured on "Window->Erlang->Ins
 h3. Build target
 
 * Eclipse SDK
-* Graphviz support from @jar:http://repository-textuml.forge.cloudbees.com/snapshot/com/abstratt/mdd/com.abstratt.mdd.oss.repository/1.0/com.abstratt.mdd.oss.repository-1.0.zip!/@
+* Graphviz support from _jar:http://repository-textuml.forge.cloudbees.com/snapshot/com/abstratt/mdd/com.abstratt.mdd.oss.repository/1.0/com.abstratt.mdd.oss.repository-1.0.zip!/_
 * EMF + Xtend (optional for now)
 
 h3. Automatic builds 
