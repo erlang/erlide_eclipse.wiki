@@ -6,9 +6,9 @@ h2. Update sites
 
 There are three update sites:
 
-* http://erlide.org/update : contains all stable releases
-* http://erlide.org/update_beta : contains the release the will be promoted to stable once it passes acceptance tests. May be broken at times, but not for long.
-* http://erlide.org/update_nightly : contains the latest and greatest, but untested code. Use it at your own risk.
+* @http://erlide.org/update@ : contains all stable releases
+* @http://erlide.org/update_beta@ : contains the release the will be promoted to stable once it passes acceptance tests. May be broken at times, but not for long.
+* @http://erlide.org/update_nightly@ : contains the latest and greatest, but untested code. Use it at your own risk.
 
 h2. Building Erlide
 
@@ -25,7 +25,7 @@ You must have an Erlang runtime called "R13B" configured on "Window->Erlang->Ins
 h3. Build target
 
 * Eclipse SDK
-* Graphviz support from jar:http://repository-textuml.forge.cloudbees.com/snapshot/com/abstratt/mdd/com.abstratt.mdd.oss.repository/1.0/com.abstratt.mdd.oss.repository-1.0.zip!/
+* Graphviz support from @jar:http://repository-textuml.forge.cloudbees.com/snapshot/com/abstratt/mdd/com.abstratt.mdd.oss.repository/1.0/com.abstratt.mdd.oss.repository-1.0.zip!/@
 * EMF + Xtend (optional for now)
 
 h3. Automatic builds 
