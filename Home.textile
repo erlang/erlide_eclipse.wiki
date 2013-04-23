@@ -32,6 +32,7 @@ h3. Reference
 * [[Creating a project]]
 * [[Importing a project]]
 * [[Configuring a project]]
+* [[Navigating through the code]]
 * [[Editor view]]
 * [[Navigator view]]
 * [[Erlang search]]
