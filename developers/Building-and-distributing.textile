@@ -12,28 +12,18 @@ There are three update sites:
 
 h2. Building Erlide
 
-Building is done using "Buckminster":http://eclipse.org/buckminster. Building with Buckminster has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project. Using regular PDE builds requires custom Ant callbacks in order to call anything else than the Java compiler, but we don't provide these anymore as they are difficult to maintain.
+Building is done using "Buckminster":http://eclipse.org/buckminster. Building with Buckminster has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project.  
 
-You must install Buckminster and "SWTBot":http://www.eclipse.org/swtbot/downloads.php in your workspace and in the target workspace (if not the same). 
+For headless builds, the @org.erlide.releng@ project contains all the necessary scripts and more detailed information. To drive the builds, there are is a @Rakefile@ script (so you need to have ruby and rake installed) which more or less calls Ant with @build.ant@.
 
-For headless builds, the @org.erlide.site@ project contains all the necessary scripts and more detailed information.
+The Ant script can install Buckminster and there is also a @setup_tools.sh@ script that will install java, ant, otp R14 and jruby in your home directory.
 
-For building from inside Eclipse, right-click on @org.erlide.site@ and choose Buckminster->Invoke action... In the dialog, specify org.erlide.site/buckminster.properties as properties file and select @site.p2@ as action. [Note: this menu seems to be present in Eclipse 3.6 only...]
-
-You must have an Erlang runtime called "R13B" configured on "Window->Erlang->Installed runtimes". If not, you will encounter "inconsistent project IDE backend is not created - check configuration!". If you have added the runtime after you have seen the error you must do a @buckmister.clean@
+For building the update site from inside Eclipse, right-click on the @org.erlide.site@ project and choose Buckminster->Invoke action... In the dialog, specify org.erlide.site/buckminster.properties as properties file and select @site.p2@ as action. [Note: this menu seems to be present in Eclipse 3.6 only...]
 
 h3. Build target
 
-* Eclipse SDK
-* Graphviz support from _jar:http://repository-textuml.forge.cloudbees.com/snapshot/com/abstratt/mdd/com.abstratt.mdd.oss.repository/1.0/com.abstratt.mdd.oss.repository-1.0.zip!/_
-* EMF + Xtend (optional for now)
+The target is installed automatically by the scripts, if it's not already there. It will be put in @~/erlide_tools/target.platform@ so that it can be reused.
 
 h3. Automatic builds 
 
 We have a "Jenkins":http://jenkins-ci.org server set up to do automatic builds, at @http://ci.erlide.org@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
-
-h3. Dependent projects
-
-Projects that depend on erlide can be built any way they like, but there are some things that might be useful to know: 
-
-* if the project contains Erlang code, it needs to be built either with custom Ant callbacks, or with Buckminster. Otherwise the compiled Erlang code is not rebuilt and older versions may be included in the result.
