@@ -27,3 +27,12 @@ The target is installed automatically by the scripts, if it's not already there.
 h3. Automatic builds 
 
 We have a "Jenkins":http://jenkins-ci.org server set up to do automatic builds, at @http://ci.erlide.org@. Here we will run automated tests and stable releases can be published to the official update sites from here too.
+
+h4. Jenkins jobs
+
+There are a number of jobs that roughly correspond to the different build tasks.
+
+* *pu*, *beta*, *master*: these are running the test suite on the respective branches from the repo (pu, release, master)
+* *p2_site*: if the tests are successful, a p2 update site is created
+* *publish_site*: picks a p2 update site and makes it available on the web. @pu@ is published automatically to @nightly@, while @beta@ and @master@ are published manually by promoting the respective builds
+* *publish_product*: puts together an Eclipse-based erlide product and publishes it. Only from @master@ and is manually started after acceptance tests.
