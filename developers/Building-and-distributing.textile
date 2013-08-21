@@ -1,6 +1,5 @@
 bq. TODO: 
 * describe update_versions.erl
-* describe build server setup (jobs)
 
 h2. Update sites
 
