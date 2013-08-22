@@ -11,7 +11,7 @@ There are three update sites:
 
 h2. Building Erlide
 
-Building is done using "Buckminster":http://eclipse.org/buckminster. Building with Buckminster has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project.  
+Building is done using "Buckminster":http://eclipse.org/buckminster. This has the great advantage that the build is done inside a regular Eclipse workspace, with the regular builders for that project, and we don't have to bother to add custom build scripts for Erlang code (that also has to use the same config as in the IDE).
 
 For headless builds, the @org.erlide.releng@ project contains all the necessary scripts and more detailed information. To drive the builds, there are is a @Rakefile@ script (so you need to have ruby and rake installed) which more or less calls Ant with @build.ant@.
 
