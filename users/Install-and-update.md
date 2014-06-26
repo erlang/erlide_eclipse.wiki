@@ -1,14 +1,14 @@
-* Install Erlang _R12_ or later, if it isn't already present on your system.
+* Install Erlang _R15_ or later, if it isn't already present on your system.
 On Windows systems, use a path with no spaces in it.
-* Install Eclipse. We target primarily version _3.5_, but _3.6_ works just
+* Install Eclipse. We target primarily version _3.7_, later versions work just
 as well.
 * If your network uses a proxy to connect to the internet, fill in the
 appropriate data in `Window -> Preferences -> Install/Update -> Proxy settings`
-* In Eclipse 3.3, install Erlide by going to `Help -> Software Updates ->
+* Install Erlide by going to `Help -> Software Updates ->
 Find` and `Install... -> Search for new features to install`. 
 * In the dialog,
 choose New remote site and enter **`Erlide`** as name and **`
-http://erlide.org/update`** as URL. 
+http://download.erlide.org/update`** as URL. 
 * Select `Erlang IDE` and maybe the optional add-ins. Press `Next`, again `Next`, accept the license agreement and `Finish`. You may be asked to agree to install unsigned content, do so.
 * Restart. Go to `Window -> Preferences -> Erlang -> Installed runtimes` and
 add an entry (or several) for your Erlang installation(s) of choice. The
@@ -18,8 +18,7 @@ required parameters are the name and the path to the top level directory (i.e.
 
 ### Update sites
 
-* Stable releases: [[http://erlide.org/update]]
-* Beta releases: [[http://erlide.org/update_beta]]
+* Stable releases: [[http://download.erlide.org/update]]
+* Beta releases: [[http://download.erlide.org/update/beta]]
 * Nightly releases (bleeding edge, may not work, use at your own risk): 
-[[http://erlide.org/update_nightly]]
-* Older stable releases: [[http://erlide.org/update_classic]]
+[[http://download.erlide.org/update/nightly]]
