@@ -25,12 +25,12 @@ The editor has all the generic Eclipse functionality and adds several Erlang-
 specific features:
 
 * Syntax highlighting
-* Indentation of Erlang code **Ctrl**+**I**. The reindentation affects the
+* Indentation of Erlang code **Ctrl+I**. The indentation affects the
 text selection or the current line only if nothing selected.
 * OTP documentation shown for external calls by hovering the cursor over a
 function call
 * Automatic completion of erlang modules, functions and records:
-**Ctrl**+Space. The list with proposals is also shown when entering **:**
+**Ctrl+Space**. The list with proposals is also shown when entering **:**
 (colon).
 * Go to declaration of function, macro or record: F3 when the cursor is
 inside that element's name.
@@ -129,6 +129,6 @@ For those not familiar with Eclipse, some short tips and tricks:
   * **Ctrl+Shift+L** will display a list of key bindings to the
 various commands
 
-  * The Eclipse help system is pretty comperhensive, use it to find your way
+  * The Eclipse help system is pretty comprehensive, use it to find your way
 around.
 
