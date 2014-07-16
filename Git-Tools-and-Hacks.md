@@ -1,4 +1,4 @@
-### Windows checkout issue
+## Windows checkout issue
 
 As of Git 1.6.5.1 there is a special new feature for windows users.
 Thanks to Johan ‘t Hart, files and directories starting with a single
@@ -9,7 +9,7 @@ Which means if you have this version of git or newer when you checkout,
 all of the Eclipse project files will be marked as hidden on Windows.
 This makes them unwritable and causes problems.
 
-#### Solutions
+### Solutions
 
 -   Set the hideDotFiles property in your global git config before you
     checkout the project. Inside your .gitconfig file should be these
@@ -21,7 +21,7 @@ This makes them unwritable and causes problems.
 -   Change the clone process so you init a local repo, change the
     property in just that repository, and then add a remote and pull.
 
-### Shell Prompt
+## Shell Prompt
 
 See this
 [guide](http://github.com/guides/put-your-git-branch-name-in-your-shell-prompt)
