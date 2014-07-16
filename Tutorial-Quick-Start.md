@@ -5,7 +5,7 @@
   1. Start eclipse
   2. If it prompts you to choose workspace, select the folder you want to work in. For this tutorial you might want to use a fresh one.
   3. On the menu bar, Choose `Help -> Software Updates...`
-  4. Select the Installed Software tab. If "Erlang IDE" appears under name, then go to [17][3].
+  4. Select the Installed Software tab. If "Erlang IDE" appears under name, then go to 17.
   5. Select the Available Software tab.
   6. Click the `Add Site...` button on the right.
   7. In the Location field, enter `http://erlide.org/update`
@@ -17,7 +17,7 @@
   13. Accept the terms of the license agreement.
   14. Click Finish.
   15. Click Yes to restart.
-  16. Go to [20][4] below
+  16. Go to 20 below
   17. Select (click on) Erlang IDE
   18. Click on the Update button on the right
   19. Follow the directions to update and restart Eclipse.
