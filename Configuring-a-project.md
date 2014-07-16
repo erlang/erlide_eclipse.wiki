@@ -1,3 +1,5 @@
+> TODO: outdated!
+
 In the Navigator pane, right-click on the project and choose `Properties ->
 Erlang`. The dialog allows you to specify the project's settings.
 
