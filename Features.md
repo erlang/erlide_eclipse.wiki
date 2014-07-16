@@ -2,7 +2,7 @@
 
 ### New Project wizard
 
-Create projects with the File -> New -> Project -> Erlang project wizard. If
+Create projects with the `File -> New -> Project -> Erlang project` wizard. If
 the project isn't new, you can do an automatic search for source files, by
 using the "Discover paths" option. Review the result and add other needed
 directories.
@@ -10,13 +10,13 @@ directories.
 ### New Module wizard
 
 Create files by right-clicking on the desired directory in the resource view,
-and choosing either File -> New -> Other -> File and entering a name ending
-with erl, or File -> New -> Erlang -> Module and following the instructions in
+and choosing either `File -> New -> Other -> File` and entering a name ending
+with erl, or `File -> New -> Erlang -> Module` and following the instructions in
 the wizard. Leave empty any fields you don't understand the meaning of.
 
 ## Configuration
 
-Preferences related to erlide can be found at Window -> Preferences -> Erlang.
+Preferences related to erlide can be found at `Window -> Preferences -> Erlang`.
 Please note that not all options are functional yet.
 
 ## Editor
