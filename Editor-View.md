@@ -1,7 +1,7 @@
 The Erlang editor provides specialized features for editing Erlang related
 files.
 
-[[/images/view_editor.png|frame|alt=editor view]]
+[[/images/view_editor.png|alt=editor view]]
 
 Associated with the editor is an Erlang-specific [outline view][4], which
 shows the structure of the active `.erl` or `.hrl` file. It is updated as you
