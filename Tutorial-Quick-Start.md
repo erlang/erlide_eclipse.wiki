@@ -49,8 +49,12 @@
   45. In some environments, Java and Erlang look for the default `.erlang.cookie` file in different places, and if you get connection problems you should enter some value for the Cookie field. If the node is already running, you have to use the same cookie value; otherwise, any string will do.
   46. Check the box to the left of "Start the Erlang node if not running presently"
   47. Click "Apply" and "Run"
-  48. In the center code pane (titled "hello.erl"), enter the following code: `hello/0` (within the brackets for the export, so it reads `-export([hello/0]).`)
+  48. In the center code pane (titled "hello.erl"), enter the following code: `hello/0` (within the brackets for the export, so it reads 
+
+  `-export([hello/0]).`
+
   49. On the next line after the export, enter the following code:
+
   ```erlang
     hello() -> io:format("Hello World!~n", []).
   ```
@@ -60,5 +64,4 @@
   53. Click OK. The file `hello.erl` is saved in the src directory and automatically built.
   54. The lower pane has a number of tabs. Select the "Console" tab.
   55. In the console pane, enter the following command `hello:hello().` and hit return. The output from the program will appear.
-  56. To exit, in the menu bar, choose File -> Close, and then File -> Exit
-
+  56. To exit, in the menu bar, choose `File -> Close`, and then `File -> Exit`
