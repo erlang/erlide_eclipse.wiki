@@ -13,4 +13,4 @@ nodes (the use case is when there are several users running Erlide on the same
 machine, it's difficult to ensure that they won't use the same name for
 nodes). The suffix is derived from the workspace path, so it is deterministic.
 
-An empty cookie field means thet the user's default cookie will be used.
+An empty cookie field means that the user's default cookie will be used.
