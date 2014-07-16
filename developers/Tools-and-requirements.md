@@ -9,11 +9,12 @@
 
 ## Tools
 
-* Download and install Eclipse 3.6, which will serve as a target for development. 
-* You can use Eclipse 3.6 for development too, but the newer Java tools are much better. I use 3.8 because there were some problems with 4.2, but will probably start trying 4.3 since from M5 the releases tend to be quite stable.
-* In your development Eclipse, install a Java 1.6 JDK and the _EGit_ and _Erlide_ plugins.
+* Download and install Eclipse 3.7, which will serve as a target for development. 
+* You can use Eclipse 3.7 for development too, but the newer Java tools are much better. I always the latest Eclipse for developing.
+* The debugger support code has different projects for R15, R16 and v17, due to changes to the compiler and/or runtime. You need all these versions installed if you make changes to the debugger.
+* In your development Eclipse, install a Java 1.6 JDK and the _EGit_, _Erlide_ and _Xtend_ plugins.
 * Other recommended plugins: AnyEdit.
-* A note about using more recent versions of Java/Eclipse/Erlang: they should work, but if the target is not 1.6/3.6/R14B, then you might use things that are not available in the base configuration or have changed since and then there will be errors (at compile-time or run-time).
+* A note about using more recent versions of Java/Eclipse/Erlang: they should work, but if the target is not 1.6/3.7/R15B, then you might use things that are not available in the base configuration or have changed since and then there will be errors (at compile-time or run-time).
 
 ## Setup
 

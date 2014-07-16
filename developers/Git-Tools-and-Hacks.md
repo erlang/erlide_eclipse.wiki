@@ -21,16 +21,6 @@ This makes them unwritable and causes problems.
 -   Change the clone process so you init a local repo, change the
     property in just that repository, and then add a remote and pull.
 
-### Eclipse integration
-
-The Eclipse Git plugin is yet in an alpha-phase. It is still useful to
-install so that the current branch’s name is displayed in the project
-navigator.
-
-I will try the other functionality, but for a start I will use the
-command-line and/or TortoiseGit to interact with Git and I recommed that
-everybody does so.
-
 ### Shell Prompt
 
 See this
