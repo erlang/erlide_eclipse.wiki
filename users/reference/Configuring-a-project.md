@@ -1,7 +1,7 @@
 In the Navigator pane, right-click on the project and choose `Properties ->
 Erlang`. The dialog allows you to specify the project's settings.
 
-[[images/projectproperties.png|frame|alt=Project properties]]
+![Project properties](images/projectproperties.png)
 
 The build backend specifies the Erlang node on which the compilation will be
 done. By default, we use the same backend as the one the IDE is using and in
@@ -14,4 +14,3 @@ machine, it's difficult to ensure that they won't use the same name for
 nodes). The suffix is derived from the workspace path, so it is deterministic.
 
 An empty cookie field means thet the user's default cookie will be used.
-
