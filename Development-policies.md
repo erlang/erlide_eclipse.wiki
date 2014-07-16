@@ -28,7 +28,7 @@ and SaveActions, please use
 - Add missing 'Override' annotations
 - Add missing 'Deprecated' annotations
 - Remove unnecessary casts
-- Remove unnecessary '\$NON-NLS\$'' tags
+- Remove unnecessary '$NON-NLS$' tags
 - Remove trailing white spaces on all lines
 - Correct indentation
 
@@ -38,7 +38,7 @@ Commit policies
 The rules are not set in stone (yet), we’ll change them as we
 gather more experience.
 
-### Development codeline (`pu` and `later` branches):
+### Development codeline (`pu`branch):
 - interim code changes may be checked in;
 - affected components must be buildable.
 
@@ -56,44 +56,5 @@ that creates merge problems.
 
 ## Versioning
 
-Please note that as we approach version 0.9, the next one after it may
-well be 0.10 and not 1.0. We have not decided about that yet.
-
-**work in progress, not decided yet**
-
-As from version 0.8 we use the following version number system (examples
-from [Cairo](http://cairographics.org/manual/cairo-version-info.html)):
-
-> We use a four-part version number scheme. In this scheme, we use
-> even vs. odd numbers to distinguish fixed points in the software vs.
-> in-progress development.
-
-```
- _ major.
-/  _ minor: even = release; odd = snapshot.
-| /  _ micro: even = stable; odd = unstable.
-| | /  qualifier: is a timestamp and may contain other info (to be defined later)
-| | | 
-1.0.0.qualifier
-```
-
-Here are a few examples of versions that one might see.
-
-#### Releases
-```
-1.0.0 - A stable release
-1.0.2 - A subsequent maintenance release
-1.2.0 - Another stable release
-```
-
-####Snapshots
-```
-1.1.2 - A snapshot (working toward the 1.2.0 release)
-```
-
-#### In-progress development
-```
-1.0.1 - Beta testing on the future 1.0.2 release
-1.1.1 - Beta testing on the future 1.0.2 release
-```
+Because the public inter-plugin APIs are changing often, we don't want to set the version to 1.0 yet, as it would either restrict changes or make the version number go up very quickly. Other than that, the versioning scheme is using the standard Eclipse logic.
 
