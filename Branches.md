@@ -1,8 +1,5 @@
 See also [[Release process]] for details about the release process.
 
-> The description here doesn’t match the one at [[Branch handling]]… we
-> need to get these updated!
-
 ## Main branches
 
 The branches from the main erlide repository.
@@ -15,7 +12,8 @@ will never be rebased.
 ### `next`
 
 All new feature branches should be branched from `next`. Usually it
-points to the commit right after a new release, but it may move forward.
+points to the commit right after a new release, but it may move forward. 
+It won't be rebased.
 
 ### `pu`
 
@@ -51,8 +49,8 @@ it into erlide’s repository. So here is how you should start:
 - Branch from `next`. See above for when it is a good idea to use `pu`
 instead.
 - Develop your feature in your own branch
-- Ask us to merge your feature into `pu`
-- Delete your branch when feature is merged
+- Send a pull request and we will review it
+- Delete your branch when the branch is merged
 
 While developing your feature you should keep up-to-date with erlide’s
 code (there maybe some changes which will impact your code or make it
@@ -63,4 +61,3 @@ done only when you are done with your feature and want to make sure the
 merge to upstream will be painless (for which I will be very grateful!).
 
 The same workflow applies for bugfixes too.
-
