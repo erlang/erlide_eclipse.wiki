@@ -3,7 +3,7 @@ Welcome to our wiki!
 
 Here you will find the project’s documentation. We moved it to this wiki
 so that it’s easier to keep it updated. Maybe more importantly,
-everybody can help us improve it! ![smile](images/icon_smile.gif)
+everybody can help us improve it! [[images/icon_smile.gif]]
 
 If you would like to contribute a larger chunk of work, please consider
 cloning the wiki repository sending a pull request.
