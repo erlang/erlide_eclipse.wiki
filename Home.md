@@ -1,5 +1,4 @@
-Welcome to our wiki!
-====================
+# Welcome to our wiki!
 
 Here you will find the project’s documentation. We moved it to this wiki
 so that it’s easier to keep it updated. Maybe more importantly,
@@ -12,8 +11,7 @@ In the beginning there will be many changes and updates and not all
 places where information is missing will be marked as such. Please have
 patience.
 
-Using erlide
-------------
+## User's guide
 
 ### Getting started
 
@@ -24,7 +22,7 @@ Using erlide
   - [[Quick start|Tutorial Quick Start]] by Eli Liang
   - [[Hello world|Tutorial Hello World]] by Alain O’Dea
 * [[Troubleshooting]]
-* Plugins
+* Plug-ins
   - [[Tracing plugin]]
   - [[Cover Plugin]]
 
@@ -47,8 +45,7 @@ Using erlide
 -   [[Erlang search]]
 -   [[Running and debugging Erlang code]]
 
-Contributing to erlide
-----------------------
+## Developer's guide
 
 ### Setting up the environment
 
