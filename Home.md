@@ -17,9 +17,15 @@ We welcome documentation improvements, see the developer's guide for details.
   - [[Hello world|Tutorial Hello World]] by Alain O’Dea
 * [[Troubleshooting]]
 * [[FAQ]] - check this out first.
-* Found a bug? [Write a support ticket!](http://www.assembla.com/spaces/erlide/support/tickets)
+
+### Bugs? Suggestions?
+
+* [Write a support ticket!](http://www.assembla.com/spaces/erlide/support/tickets)
   Please attach (or email) logs retrieved with
   `Window -> Preferences -> Erlang -> Report problem`.
+
+Of course, code contributions are more than welcome. See below for details and I will be
+glad to guide you around the code.
 
 #### Reference
 
