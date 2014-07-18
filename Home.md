@@ -1,15 +1,9 @@
-# Welcome to our wiki!
+![erlide logo](https://raw.githubusercontent.com/erlide/erlide/pu/org.erlide.branding/images/erl-zen-badge-160.png)
 
-Here you will find the project’s documentation. We moved it to this wiki
-so that it’s easier to keep it updated. Maybe more importantly,
-everybody can help us improve it! [[images/icon_smile.gif]]
+The documentation for erlide is managed in the [[wiki|http://github.com/erlide/erlide/wiki]]
+and the Eclipse help is generated automatically from there.
 
-If you would like to contribute a larger chunk of work, please consider
-cloning the wiki repository sending a pull request.
-
-In the beginning there will be many changes and updates and not all
-places where information is missing will be marked as such. Please have
-patience.
+We welcome documentation improvements, see the developer's guide for details.
 
 ## User's guide
 
@@ -52,7 +46,7 @@ patience.
 -   [[Tools and requirements]]
 -   [[Accessing the code]]
 
-### Hacking erlide
+### Contributing to erlide
 
 So you want to get hacking on erlide. If you’re new to Git, please read
 [[New to Git]]. If you know your way around it, read the following
