@@ -50,8 +50,10 @@
 46. Check the box to the left of "Start the Erlang node if not running presently"
 47. Click "Apply" and "Run"
 48. In the center code pane (titled "hello.erl"), enter the following code: `hello/0` (within the brackets for the export, so it reads
+
   `-export([hello/0]).`
 49. On the next line after the export, enter the following code:
+
   ```erlang
     hello() -> io:format("Hello World!~n", []).
   ```
