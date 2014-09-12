@@ -14,6 +14,7 @@ There are two options: you can measure code coverage for a **whole project** or 
 _Remember, when placing tests in different place, your tests may not be found_
 
 [[images/cover/launch.png]]
+![ddd](images/cover/launch.png)
 
 ## Code coverage analysis results.
 
