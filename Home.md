@@ -30,8 +30,7 @@ glad to guide you around the code.
 #### Reference
 
 * [[Concepts]]
-* [[Creating a project]]
-* [[Importing a project]]
+* [[Creating a project]] (from scratch or from existing code)
 * [[Configuring a project]]
 * [[Navigating through the code]]
 * [[Editor view]]
