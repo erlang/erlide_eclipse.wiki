@@ -6,7 +6,7 @@ in the navigator, right-clicking and choosing New -> Erlang Project
   [[/images/file_menu.png|frame]]
 
 2. In the New Erlang Project wizard, enter the project name and if needed
-choose the project's location
+choose the project's desired location. If you already have code in that location, it will be recognized and imported.
 
   [[/images/new_project_wizard.png|frame]]
 
