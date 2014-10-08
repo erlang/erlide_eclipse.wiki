@@ -20,7 +20,7 @@ We welcome documentation improvements, see the developer's guide for details.
 
 ### Bugs? Suggestions?
 
-* [Write a support ticket!](http://www.assembla.com/spaces/erlide/support/tickets)
+* [Write a support ticket!](https://github.com/erlide/erlide/issues)
   Please attach (or email) logs retrieved with
   `Window -> Preferences -> Erlang -> Report problem`.
 
