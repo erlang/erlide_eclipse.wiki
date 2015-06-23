@@ -1,6 +1,5 @@
 ## Prerequisites
 
-* Subscribe to the erlide-devel mailing list. This way all questions and answers are searchable by future contributors. You can subscribe at [[http://lists.sourceforge.net/lists/listinfo/erlide-devel]]. The list is not very active currently, because we're just two people and it's faster to chat or email directly. When there will be more active people, we will start using the list, of course. Send a "hello" message so that we know you're there :-)
 * The issue manager is at https://github.com/erlide/erlide/issues.
 * It would be highly recommended to have some background with Java and Eclipse development, the learning curve can be quite steep. You probably won't start by implementing a new plug-in from scratch, but it helps to know how things are working and where to look. Some suggestions for tutorials/documentation/books:
   * the eclipse documentation, of course
@@ -11,8 +10,8 @@
 
 * Download and install Eclipse 3.7, which will serve as a target for development.
 * You can use Eclipse 3.7 for development too, but the newer Java tools are much better. I always the latest Eclipse for developing.
-* The debugger support code has different projects for R15, R16 and v17, due to changes to the compiler and/or runtime. You need all these versions installed if you make changes to the debugger.
-* In your development Eclipse, install a Java 1.6 JDK and the _EGit_, _Erlide_ and _Xtend_ plugins.
+* The debugger support code has different projects for OTP R15, R16, 17 and 18, due to changes to the compiler and/or runtime. You need all these versions installed if you make changes to the debugger.
+* In your development Eclipse, install a Java 1.6 (or later) JDK and the _EGit_, _Erlide_ and _Xtend_ (2.8+) plugins.
 * Other recommended plugins: AnyEdit.
 * A note about using more recent versions of Java/Eclipse/Erlang: they should work, but if the target is not 1.6/3.7/R15B, then you might use things that are not available in the base configuration or have changed since and then there will be errors (at compile-time or run-time).
 

@@ -63,15 +63,7 @@ Committing the patch
 Sending the patch
 -----------------
 
-Either use the “Pull request” button at GitHub or send an email to
-<code>erlide-devel@lists.sourceforge.net</code> with a reference to your
-github repository and name of the branch to pull from. To make it really
-easy for us to fetch the patch, you can include the entire git command.
-For example:
-
-    git fetch git://github.com/vladdu/erlide.git my-cool-updates
-
-`my-cool-updates` is the name of the branch.
+Use the “Pull request” button at GitHub.
 
 Receiving your patch
 --------------------
